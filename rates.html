@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Rate List — Refame | Fame On Demand</title>
+
+  <!-- Primary SEO Meta Tags -->
+  <meta name="title" content="Complete SMM Rate List (PKR & USD) — Refame">
+  <meta name="description" content="Official Refame rate list for Instagram, TikTok, Facebook, YouTube, X (Twitter), Spotify, LinkedIn, Telegram, Snapchat, Web Traffic, Google Maps, WhatsApp, Discord & more.">
+  <meta name="keywords" content="Refame rate list, SMM panel rates Pakistan PKR, Instagram followers price PKR, TikTok views likes rates, Facebook watch time price, YouTube subscribers rate, Atif Effects">
+  <meta name="author" content="Atif Effects">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#F4F6F5">
+
+  <!-- Open Graph / WhatsApp Link Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Refame">
+  <meta property="og:title" content="Complete SMM Rate List — Refame">
+  <meta property="og:description" content="Transparent PKR & USD rates, Order IDs, minimum/maximum limits, and required order details across all 19+ social platforms.">
+  <meta property="og:image" content="assets/images/favicon.ico">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Complete SMM Rate List — Refame">
+  <meta name="twitter:description" content="Transparent PKR & USD rates, Order IDs, minimum/maximum limits, and required order details across all platforms.">
+  <meta name="twitter:image" content="assets/images/favicon.ico">
+
+  <!-- Favicon & Apple Touch Icon -->
+  <link rel="icon" href="assets/images/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/images/favicon.ico">
+
+  <!-- Shared Master Stylesheets -->
+  <link rel="stylesheet" href="assets/libs/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/libs/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/storefront.css">
+
+  <!-- Rate List Page Styles -->
+  <style>
+    .platform-filter-bar {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.25rem 0.1rem 0.75rem 0.1rem;
+      scrollbar-width: thin;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .platform-filter-bar::-webkit-scrollbar {
+      height: 4px;
+    }
+
+    .platform-filter-bar::-webkit-scrollbar-thumb {
+      background: rgba(108, 126, 117, 0.3);
+      border-radius: 50rem;
+    }
+
+    .platform-tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background-color: #FFFFFF;
+      border: 1px solid var(--border-light);
+      color: var(--text-main);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.5rem 0.95rem;
+      border-radius: 50rem;
+      white-space: nowrap;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.2s ease;
+    }
+
+    .platform-tab-btn:hover {
+      border-color: var(--brand-forest-medium);
+      color: var(--brand-forest-medium);
+      transform: translateY(-1px);
+    }
+
+    .platform-tab-btn.active {
+      background-color: var(--brand-forest-dark);
+      border-color: var(--brand-forest-dark);
+      color: var(--brand-lime);
+    }
+
+    .platform-tab-count {
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 0.12rem 0.45rem;
+      border-radius: 50rem;
+      background-color: var(--bs-body-bg);
+      color: var(--text-muted-green);
+    }
+
+    .platform-tab-btn.active .platform-tab-count {
+      background-color: rgba(180, 241, 5, 0.18);
+      color: var(--brand-lime);
+    }
+
+    .rate-section-header {
+      background-color: #FFFFFF;
+      padding: 1.15rem 1.35rem;
+      border-bottom: 1px solid rgba(11, 19, 15, 0.06);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .rate-section-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .rate-section-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-lg);
+      background-color: var(--brand-forest-dark);
+      color: var(--brand-lime);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      flex-shrink: 0;
+    }
+
+    .rate-id-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background-color: var(--bs-body-bg);
+      color: var(--brand-forest-dark);
+      border: 1px solid var(--border-light);
+      padding: 0.25rem 0.6rem;
+      border-radius: var(--radius-md);
+    }
+
+    .sub-platform-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      background-color: rgba(7, 47, 31, 0.07);
+      color: var(--brand-forest-medium);
+      padding: 0.2rem 0.55rem;
+      border-radius: 50rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .req-chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      max-width: 280px;
+      white-space: normal;
+    }
+
+    .req-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.71rem;
+      font-weight: 700;
+      background-color: #F8FAF9;
+      color: var(--text-main);
+      border: 1px solid rgba(11, 19, 15, 0.08);
+      padding: 0.2rem 0.55rem;
+      border-radius: 50rem;
+    }
+
+    .req-chip i {
+      color: var(--brand-forest-medium);
+      font-size: 0.72rem;
+    }
+
+    .rate-price-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--brand-forest-dark);
+      background-color: rgba(180, 241, 5, 0.25);
+      padding: 0.3rem 0.7rem;
+      border-radius: 50rem;
+    }
+
+    .rate-ask-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-muted-green);
+      background-color: var(--bs-body-bg);
+      border: 1px dashed rgba(108, 126, 117, 0.4);
+      padding: 0.28rem 0.65rem;
+      border-radius: 50rem;
+    }
+
+    .limits-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      font-size: 0.78rem;
+      white-space: normal;
+      min-width: 155px;
+    }
+
+    @media (max-width: 576px) {
+      .rate-section-header {
+        padding: 1rem;
+      }
+
+      .table-custom th,
+      .table-custom td {
+        padding: 0.8rem 0.85rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ==========================================
+       START: Sidebar Component
+       ========================================== -->
+  <aside class="sidebar-wrapper" id="sidebar">
+    <!-- Brand Logo / Identity -->
+    <a href="index.html" class="sidebar-brand">
+      <i class="bi bi-asterisk"></i>
+      <span>Refame</span>
+    </a>
+
+    <!-- Navigation Menu -->
+    <div class="flex-grow-1 overflow-y-auto">
+      <!-- Group: Menu -->
+      <div class="sidebar-menu-section">
+        <div class="sidebar-menu-title">Menu</div>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="index.html" class="sidebar-menu-link" id="menu-overview" title="Home">
+              <i class="bi bi-grid-fill"></i>
+              <span>Home</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Group: Platforms -->
+      <div class="sidebar-menu-section">
+        <div class="sidebar-menu-title">Platforms</div>
+        <ul class="sidebar-menu-list" id="platform-sidebar-menu">
+          <!-- Primary Platforms -->
+          <li class="sidebar-menu-item">
+            <a href="platforms/ig.html" class="sidebar-menu-link" id="menu-instagram" title="Instagram">
+              <i class="bi bi-instagram"></i>
+              <span>Instagram</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/fb.html" class="sidebar-menu-link" id="menu-facebook" title="Facebook">
+              <i class="bi bi-facebook"></i>
+              <span>Facebook</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/snapchat.html" class="sidebar-menu-link" id="menu-snapchat" title="Snapchat">
+              <i class="bi bi-snapchat"></i>
+              <span>Snapchat</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/yt.html" class="sidebar-menu-link" id="menu-youtube" title="YouTube">
+              <i class="bi bi-youtube"></i>
+              <span>YouTube</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/tiktok.html" class="sidebar-menu-link" id="menu-tiktok" title="TikTok">
+              <i class="bi bi-tiktok"></i>
+              <span>TikTok</span>
+            </a>
+          </li>
+
+          <!-- Divider Line 1 -->
+          <li class="sidebar-menu-divider" role="separator"></li>
+
+          <!-- Secondary Platforms -->
+          <li class="sidebar-menu-item">
+            <a href="platforms/twitter.html" class="sidebar-menu-link" id="menu-twitter" title="Twitter">
+              <i class="bi bi-twitter-x"></i>
+              <span>Twitter</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/spotify.html" class="sidebar-menu-link" id="menu-spotify" title="Spotify">
+              <i class="bi bi-spotify"></i>
+              <span>Spotify</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/linkedin.html" class="sidebar-menu-link" id="menu-linkedin" title="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/telegram.html" class="sidebar-menu-link" id="menu-telegram" title="Telegram">
+              <i class="bi bi-telegram"></i>
+              <span>Telegram</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/web-traffic.html" class="sidebar-menu-link" id="menu-web-traffic" title="Web Traffic">
+              <i class="bi bi-globe2"></i>
+              <span>Web Traffic</span>
+            </a>
+          </li>
+
+          <!-- Divider Line 2 -->
+          <li class="sidebar-menu-divider" role="separator"></li>
+
+          <!-- Others Group -->
+          <li class="sidebar-menu-item">
+            <a href="platforms/other.html" class="sidebar-menu-link" id="menu-others" title="Others">
+              <i class="bi bi-grid-3x3-gap-fill"></i>
+              <span>Others</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Group: More -->
+      <div class="sidebar-menu-section">
+        <div class="sidebar-menu-title">More</div>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="offer.html" class="sidebar-menu-link" id="menu-offers" title="Special Offers">
+              <i class="bi bi-gift-fill"></i>
+              <span>Special Offers</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="rates.html" class="sidebar-menu-link active" id="menu-basictables" title="Rate List">
+              <i class="bi bi-table"></i>
+              <span>Rate List</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+  <!-- ==========================================
+       END: Sidebar Component
+       ========================================== -->
+
+
+  <!-- ==========================================
+       START: Main Content Area
+       ========================================== -->
+  <div class="main-wrapper">
+
+    <!-- Top Navbar -->
+    <header class="navbar-custom">
+      <div class="navbar-left">
+        <button class="btn-desktop-toggle d-none d-xl-flex align-items-center justify-content-center"
+          id="desktop-sidebar-toggle" aria-label="Minimize Sidebar">
+          <i class="bi bi-chevron-bar-left"></i>
+        </button>
+
+        <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle Navigation">
+          <i class="bi bi-list"></i>
+        </button>
+
+        <div class="dropdown">
+          <button class="btn-quick-action dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"
+            id="rate-switcher-dropdown">
+            <i class="bi bi-table"></i>
+            <span>Rate List</span>
+            <i class="bi bi-chevron-down ms-1" style="font-size: 0.7rem;"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-quick-action" aria-labelledby="rate-switcher-dropdown">
+            <li class="dropdown-header">Order Directly</li>
+            <li><a class="dropdown-item" href="platforms/ig.html"><i class="bi bi-instagram"></i> Instagram</a></li>
+            <li><a class="dropdown-item" href="platforms/fb.html"><i class="bi bi-facebook"></i> Facebook</a></li>
+            <li><a class="dropdown-item" href="platforms/snapchat.html"><i class="bi bi-snapchat"></i> Snapchat</a></li>
+            <li><a class="dropdown-item" href="platforms/yt.html"><i class="bi bi-youtube"></i> YouTube</a></li>
+            <li><a class="dropdown-item" href="platforms/tiktok.html"><i class="bi bi-tiktok"></i> TikTok</a></li>
+            <li><a class="dropdown-item" href="platforms/twitter.html"><i class="bi bi-twitter-x"></i> Twitter</a></li>
+            <li><a class="dropdown-item" href="platforms/spotify.html"><i class="bi bi-spotify"></i> Spotify</a></li>
+            <li><a class="dropdown-item" href="platforms/linkedin.html"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
+            <li><a class="dropdown-item" href="platforms/telegram.html"><i class="bi bi-telegram"></i> Telegram</a></li>
+            <li><a class="dropdown-item" href="platforms/web-traffic.html"><i class="bi bi-globe2"></i> Web Traffic</a></li>
+            <li><a class="dropdown-item" href="platforms/other.html"><i class="bi bi-grid-3x3-gap-fill"></i> Others</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="offer.html"><i class="bi bi-gift-fill"></i> Special Bundle Offers</a></li>
+            <li><a class="dropdown-item" href="index.html"><i class="bi bi-grid-fill"></i> Back to Home</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="navbar-search-wrapper">
+        <input type="text" class="navbar-search-input"
+          placeholder="Search Order ID (e.g. 885), service, or platform..."
+          id="rate-search-input" autocomplete="off">
+        <button class="navbar-search-btn" type="button" id="clear-rate-search" aria-label="Search Rate List">
+          <i class="bi bi-search" id="rate-search-icon"></i>
+        </button>
+      </div>
+
+      <div class="navbar-actions">
+        <div class="currency-switcher" role="group" aria-label="Currency Switcher">
+          <button type="button" class="currency-btn active" data-currency="PKR" id="btn-curr-pkr">PKR</button>
+          <button type="button" class="currency-btn" data-currency="USD" id="btn-curr-usd">USD</button>
+        </div>
+
+        <button class="navbar-action-btn d-none d-sm-flex" type="button" aria-label="Toggle Fullscreen"
+          id="btn-fullscreen" title="Fullscreen">
+          <i class="bi bi-arrows-fullscreen"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header mb-3 anim-reveal">
+      <div>
+        <h1 class="page-title">Official Refame Rate List</h1>
+        <p class="page-subtitle">All service Order IDs, unit rates, min/max limits, and required details in one place.</p>
+      </div>
+      <nav aria-label="breadcrumb" class="d-none d-sm-block">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html" class="text-muted-green">Home</a></li>
+          <li class="breadcrumb-item active text-main fw-bold" aria-current="page">Rate List</li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- Hero Info Banner -->
+    <div class="card alert-green-card hero-banner-full mb-3 anim-reveal anim-delay-1">
+      <svg class="alert-green-bg-shape" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 0V100M0 50H100M14.64 14.64L85.36 85.36M85.36 14.64L14.64 85.36" stroke="#B4F105" stroke-width="14"
+          stroke-linecap="round" opacity="0.22" />
+      </svg>
+      <div class="z-index-2">
+        <span class="alert-green-badge mb-2" id="total-services-badge">106 Active Services • 19+ Platforms</span>
+        <div class="alert-green-text mb-1">Tap "Order" on any service to open its instant calculator &amp; receipt generator.</div>
+        <div class="alert-green-date mb-0">Note: Always keep your account/post set to Public before placing an order.</div>
+      </div>
+      <div class="z-index-2">
+        <a href="offer.html" class="alert-green-link">
+          <span>View 80% OFF Bundles &amp; 300 PKR Free</span>
+          <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Platform Filter Tabs -->
+    <div class="platform-filter-bar mb-3 anim-reveal anim-delay-2" id="platform-filter-bar" role="tablist"></div>
+
+    <!-- Dynamic Rate Tables Container -->
+    <div id="rates-sections-container" class="anim-reveal anim-delay-3"></div>
+
+    <!-- Footer -->
+    <footer class="footer-custom">
+      <div class="footer-left">
+        <span class="footer-logo">
+          <i class="bi bi-asterisk"></i> Refame
+        </span>
+        <span class="footer-separator">|</span>
+        <span class="footer-copy">&copy; 2026 <strong>Refame</strong> — Fame On Demand by <strong>Atif Effects</strong></span>
+      </div>
+      <div class="footer-right">
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="offer.html" class="footer-link">Special Offers</a></li>
+          <li><a href="platforms/ig.html" class="footer-link">Instagram</a></li>
+          <li><a href="rates.html" class="footer-link">Rate List <span class="status-dot"></span></a></li>
+        </ul>
+      </div>
+    </footer>
+
+  </div>
+  <!-- ==========================================
+       END: Main Content Area
+       ========================================== -->
+
+  <!-- Bootstrap JS -->
+  <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Master Rate List Data & Interactive Filter Engine -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const USD_EXCHANGE_RATE = 276.72; // 1 USD = 276.72 PKR
+      let currentCurrency = 'PKR';
+      let activePlatformFilter = 'all';
+      let searchQuery = '';
+
+      function escapeHTML(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      // =========================================================================
+      // MASTER RATE LIST DATA
+      // Tip: Jahan pricePKR: null hai, wahan jab aap price set karein toh bas
+      // null ko number se replace kar dein (maslan pricePKR: 450) — PKR & USD
+      // dono automatic update ho jayenge!
+      // =========================================================================
+      const RATE_DATA = [
+        {
+          key: 'instagram',
+          name: 'Instagram',
+          icon: 'bi-instagram',
+          orderPage: 'platforms/ig.html',
+          services: [
+            { id: '885', name: 'Instagram Followers', unit: '1K', pricePKR: 640, min: '500', maxSpeed: 'Max 100K/Day', required: ['Profile Link', 'Quantity'] },
+            { id: '6872', name: 'Instagram Reel Views', unit: '5K', pricePKR: 140, min: '5K', maxSpeed: 'Max 500K/Day', required: ['Reel Link', 'Quantity'] },
+            { id: '3463', name: 'Instagram Likes', unit: '1K', pricePKR: 380, min: '500', maxSpeed: 'Max 100K/Day', required: ['Reel/Post Link', 'Quantity'] },
+            { id: '6880', name: 'Instagram Shares', unit: '1K', pricePKR: 280, min: '500', maxSpeed: 'Max Unlimited', required: ['Reel/Post Link', 'Quantity'] },
+            { id: '6492', name: 'Instagram Comments', unit: '1K', pricePKR: 440, min: '500', maxSpeed: 'Max 20K/Day', required: ['Reel/Post Link', 'Quantity'] },
+            { id: '3862', name: 'Instagram Repost Reach', unit: '1K', pricePKR: 560, min: '500', maxSpeed: 'Max 1M/Day', required: ['Post Link', 'Quantity'] },
+            { id: '4370', name: 'Instagram Dashboard Views', unit: '1K', pricePKR: 160, min: '1K', maxSpeed: 'Max 30M/Day', required: ['Video Link', 'Quantity'] },
+            { id: '6448', name: 'Instagram Post/Video Impressions + Reach From The Explore', unit: '1K', pricePKR: 280, min: '1K', maxSpeed: 'Max Unlimited', required: ['Reel/Post Link', 'Quantity'] }
+          ]
+        },
+        {
+          key: 'tiktok',
+          name: 'TikTok',
+          icon: 'bi-tiktok',
+          orderPage: 'platforms/tiktok.html',
+          services: [
+            { id: '5841', name: 'TikTok Followers', unit: '1K', pricePKR: 760, min: '500', maxSpeed: 'Max 100K/Day', required: ['Profile Link', 'Quantity'] },
+            { id: '434', name: 'TikTok Likes', unit: '1K', pricePKR: 360, min: '500', maxSpeed: 'Max 200K/Day', required: ['Video Link', 'Quantity'] },
+            { id: '5062', name: 'TikTok Views', unit: '1K', pricePKR: 240, min: '500', maxSpeed: 'Max 100M/Day', required: ['Video Link', 'Quantity'] },
+            { id: '3494', name: 'TikTok Reposts', unit: '1K', pricePKR: 480, min: '500', maxSpeed: 'Max 5K/Day', required: ['Video Link', 'Quantity'] },
+            { id: '5032', name: 'TikTok Comments', unit: '1K', pricePKR: 1100, min: '500', maxSpeed: 'Max 10K/Day', required: ['Post Link', 'Quantity'] },
+            { id: '2771', name: 'TikTok Live Stream Views', unit: '1K', pricePKR: 860, min: '500', maxSpeed: 'Max 100K/Day', required: ['Profile Link', 'Quantity'] },
+            { id: '4742', name: 'TikTok Live Stream Likes', unit: '1K', pricePKR: 280, min: '500', maxSpeed: 'Max 20M/Day', required: ['Profile Link', 'Quantity'] },
+            { id: '587', name: 'TikTok PK Battle Points', unit: '1K', pricePKR: 260, min: '500', maxSpeed: 'Max 20M/Day', required: ['Live Stream / Profile Link', 'Quantity'] }
+          ]
+        },
+        {
+          key: 'facebook',
+          name: 'Facebook',
+          icon: 'bi-facebook',
+          orderPage: 'platforms/fb.html',
+          services: [
+            { id: '1526', name: 'Facebook Followers', unit: '1K', pricePKR: 340, min: '500', maxSpeed: 'Max 100K/Day', required: ['Page or Profile Link', 'Quantity'] },
+            { id: '3415', name: 'Facebook Page Likes + Followers', unit: '1K', pricePKR: 440, min: '500', maxSpeed: 'Max 100K/Day', required: ['Page Link', 'Quantity'] },
+            { id: '457', name: 'Facebook Post Likes', unit: '1K', pricePKR: 380, min: '500', maxSpeed: 'Max 100K/Day', required: ['Post Link', 'Quantity'] },
+            { id: '3264', name: 'Facebook Post Reactions (👍)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 300K • Speed 10K/Day', required: ['Post Link', 'Quantity'] },
+            { id: '4876', name: 'Facebook Video / Reel Views', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Max Unlimited • Speed 10K/Day', required: ['Video/Reel Link', 'Quantity'] },
+            { id: '192', name: 'Facebook Post Shares', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 10M • Speed 10K/Day', required: ['Post Link', 'Quantity'] },
+            { id: '6870', name: 'Facebook Comments (Random)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Speed 50K/Day • Instant Start', required: ['Post Link', 'Quantity'] },
+            { id: '70', name: 'Facebook Group Members', unit: '1K', pricePKR: 680, min: '500', maxSpeed: 'Standard Delivery', required: ['Group Link', 'Quantity'] },
+            { id: '504', name: 'Facebook Live Stream Views (15 Minutes)', unit: '1K', pricePKR: 280, min: '500', maxSpeed: 'Max 30K • Instant Start', required: ['Live Stream Link', 'Quantity'] },
+            { id: '6737', name: 'Facebook 60k Minutes Watch Time (Monetizable)', unit: '60K Mins', pricePKR: 480, min: '60K Mins', maxSpeed: 'Monetizable Pack', required: ['Page / Video Link', 'Quantity'] }
+          ]
+        },
+        {
+          key: 'youtube',
+          name: 'YouTube',
+          icon: 'bi-youtube',
+          orderPage: 'platforms/yt.html',
+          services: [
+            { id: '4333', name: 'YouTube Subscribers', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 30K • Speed 30K/Day', required: ['Channel Link', 'Quantity'] },
+            { id: '5669', name: 'YouTube Video / Shorts Views', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Speed 1-2K/Day • No Drop', required: ['Video/Shorts Link', 'Quantity'] },
+            { id: '3822', name: 'YouTube Native Social Ads Views', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Speed 100K/Day • Lifetime Refill', required: ['Video Link', 'Quantity'] },
+            { id: '6495', name: 'YouTube Likes', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Speed 100K/Day • No Drop', required: ['Video/Shorts Link', 'Quantity'] },
+            { id: '6523', name: 'YouTube Watch Time (15 Mins+ Video)', unit: '1K Hours', pricePKR: null, min: '100 Hours', maxSpeed: 'Speed 200 Hours/Day • 30 Days Refill', required: ['Video Link', 'Quantity'] },
+            { id: '5342', name: 'YouTube Custom Comments', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Speed 30K/Day • Super Instant', required: ['Video Link', 'Quantity', 'Comments List'] },
+            { id: '5675', name: 'YouTube AI Auto Comments', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Speed 10K/Day • Non Drop', required: ['Video/Shorts Link', 'Quantity'] },
+            { id: '4329', name: 'YouTube Comment Likes', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 500K • Speed 50K/Day', required: ['Comment Link', 'Quantity'] },
+            { id: '1160', name: 'YouTube Comment Reply Likes', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 5K • 30 Days Refill', required: ['Comment Link', 'Quantity'] },
+            { id: '5484', name: 'YouTube Video Shares', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 150K • Lifetime Guarantee', required: ['Video Link', 'Quantity'] },
+            { id: '5281', name: 'YouTube Live Stream Views (15 Minutes)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 500K • 100% Concurrent', required: ['Live Stream Link', 'Quantity'] }
+          ]
+        },
+        {
+          key: 'twitter',
+          name: 'X (Twitter)',
+          icon: 'bi-twitter-x',
+          orderPage: 'platforms/twitter.html',
+          services: [
+            { id: '4616', name: 'X (Twitter) Followers', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 100K • Speed 100K/Day', required: ['Profile Link', 'Quantity'] },
+            { id: '4621', name: 'X (Twitter) Likes', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 100K • Speed 100K/Day', required: ['Post/Tweet Link', 'Quantity'] },
+            { id: '567', name: 'X (Twitter) Retweets', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 100K • Speed 100K/Day', required: ['Post/Tweet Link', 'Quantity'] },
+            { id: '4821', name: 'X (Twitter) Tweet / Video Views', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Max Unlimited • Speed 10M/Day', required: ['Post/Tweet Link', 'Quantity'] },
+            { id: '247', name: 'X (Twitter) Impressions (Analytics)', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Speed 5M/Day • 30 Days Guarantee', required: ['Post/Tweet Link', 'Quantity'] },
+            { id: '248', name: 'X (Twitter) Random Comments', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Speed 300/Day', required: ['Post/Tweet Link', 'Quantity'] },
+            { id: '3010', name: 'X (Twitter) Profile Clicks', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 100M • Instant Start', required: ['Profile Link', 'Quantity'] }
+          ]
+        },
+        {
+          key: 'spotify',
+          name: 'Spotify',
+          icon: 'bi-spotify',
+          orderPage: 'platforms/spotify.html',
+          services: [
+            { id: '250', name: 'Spotify Followers (User / Playlist / Artist)', unit: '1K', pricePKR: null, min: '500', maxSpeed: '90 Days Refill', required: ['Profile/Playlist/Artist Link', 'Quantity'] },
+            { id: '243', name: 'Spotify Plays (Track / Mix)', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Speed 10-20K/Day • Lifetime', required: ['Track Link', 'Quantity'] },
+            { id: '244', name: 'Spotify Playlist Plays', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Speed 200-1K/Day • Lifetime', required: ['Playlist Link', 'Quantity'] },
+            { id: '237', name: 'Spotify Saves (Premium)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Instant Start', required: ['Track/Album Link', 'Quantity'] }
+          ]
+        },
+        {
+          key: 'linkedin',
+          name: 'LinkedIn',
+          icon: 'bi-linkedin',
+          orderPage: 'platforms/linkedin.html',
+          services: [
+            { id: '821', name: 'LinkedIn Profile & Company Page Followers', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Speed 200-1K/Day • 60 Days Refill', required: ['Profile/Page Link', 'Quantity'] },
+            { id: '818', name: 'LinkedIn Connections', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 5K • Speed 1K/Day', required: ['Profile Link', 'Quantity'] },
+            { id: '817', name: 'LinkedIn Post Likes', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 5K • Speed 1K/Day', required: ['Post Link', 'Quantity'] },
+            { id: '4580', name: 'LinkedIn Post Reactions (❤️)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 100K • Speed 10K/Day', required: ['Post Link', 'Quantity'] },
+            { id: '823', name: 'LinkedIn Post Shares / Reposts', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 5K • Speed 1K/Day', required: ['Post Link', 'Quantity'] },
+            { id: '824', name: 'LinkedIn Post Comments (Random)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 5K • Speed 1K/Day', required: ['Post Link', 'Quantity'] },
+            { id: '5712', name: 'LinkedIn Custom Comments', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Speed 50K/Day • 30 Days Refill', required: ['Post Link', 'Quantity', 'Comments List'] },
+            { id: '454', name: 'LinkedIn Group Members', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 10K • Speed 1K/Day', required: ['Group Link', 'Quantity'] },
+            { id: '4573', name: 'LinkedIn Newsletter Subscribers', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 100K • Speed 10K/Day', required: ['Newsletter Link', 'Quantity'] },
+            { id: '4579', name: 'LinkedIn Endorsements', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 100K • Speed 10K/Day', required: ['Profile Link', 'Quantity'] },
+            { id: '4582', name: 'LinkedIn Recommendations', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 100K • Speed 10K/Day', required: ['Profile Link', 'Quantity'] },
+            { id: '4577', name: 'LinkedIn Post Sends', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 100K • Speed 10K/Day', required: ['Post Link', 'Quantity'] },
+            { id: '4583', name: 'LinkedIn Mass DM', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 100K • Speed 10K/Day', required: ['Profile/Post Link', 'Quantity', 'Message'] }
+          ]
+        },
+        {
+          key: 'telegram',
+          name: 'Telegram',
+          icon: 'bi-telegram',
+          orderPage: 'platforms/telegram.html',
+          services: [
+            { id: '5605', name: 'Telegram Members (Channel / Group)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Speed 50K/Day • 3 Days Refill', required: ['Channel/Group Link', 'Quantity'] },
+            { id: '478', name: 'Telegram Premium Online Members', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 20K • 3 Days Premium', required: ['Channel/Group Link', 'Quantity'] },
+            { id: '5779', name: 'Telegram Post Views (1 Post)', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Instant Start • Fast', required: ['Post Link', 'Quantity'] },
+            { id: '117', name: 'Telegram Post Views (Last 5 Posts)', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Max 10M • Fast', required: ['Channel Link', 'Quantity'] },
+            { id: '863', name: 'Telegram Auto Future Views (5 Posts)', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Auto Delivery', required: ['Channel Link', 'Quantity'] },
+            { id: '6529', name: 'Telegram Positive Reactions (👍❤️🔥)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Instant Start • Fast', required: ['Post Link', 'Quantity'] },
+            { id: '6530', name: 'Telegram Negative Reactions (👎😱😢)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Instant Start • Fast', required: ['Post Link', 'Quantity'] },
+            { id: '873', name: 'Telegram Auto Future Positive Reactions (10 Posts)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 2M', required: ['Channel Link', 'Quantity'] },
+            { id: '2203', name: 'Telegram Story Views', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 500K • Instant Start', required: ['Story Link', 'Quantity'] },
+            { id: '4138', name: 'Telegram Story Reactions (Positive)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 1M • Speed 100K/Day', required: ['Story Link', 'Quantity'] },
+            { id: '6096', name: 'Telegram Post Shares', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Post Link', 'Quantity'] },
+            { id: '6108', name: 'Telegram Poll Votes / Likes', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Poll Post Link', 'Quantity', 'Option Number'] },
+            { id: '6212', name: 'Telegram Bot Start (Regular)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Instant Start', required: ['Bot Link', 'Quantity'] },
+            { id: '488', name: 'Telegram Premium Bot Start (5 Days)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 20K • Instant Start', required: ['Bot Link', 'Quantity'] },
+            { id: '497', name: 'Telegram Premium Channel Boost (1 Day)', unit: '1K', pricePKR: null, min: '100', maxSpeed: 'Max 20K • Instant Start', required: ['Channel Link', 'Quantity'] }
+          ]
+        },
+        {
+          key: 'snapchat',
+          name: 'Snapchat',
+          icon: 'bi-snapchat',
+          orderPage: 'platforms/snapchat.html',
+          services: [
+            { id: '5705', name: 'Snapchat Followers', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 10K • Start 0-3 Hours', required: ['Username / Profile Link', 'Quantity'] },
+            { id: '1903', name: 'Snapchat Friend Requests', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 10K • Speed 1K/Day', required: ['Username / Profile Link', 'Quantity'] },
+            { id: '1905', name: 'Snapchat Video Likes', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 10K • Speed 1K/Day', required: ['Video / Spotlight Link', 'Quantity'] },
+            { id: '5859', name: 'Snapchat Likes + Views (Real Users)', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Max 5K • Instant Start', required: ['Video / Spotlight Link', 'Quantity'] },
+            { id: '5868', name: 'Snapchat Story Views (All Stories - Mixed Arab)', unit: '1K', pricePKR: null, min: '100', maxSpeed: 'Speed 100/Day', required: ['Username / Story Link', 'Quantity'] }
+          ]
+        },
+        {
+          key: 'web-traffic',
+          name: 'Web Traffic (Worldwide)',
+          shortName: 'Web Traffic',
+          icon: 'bi-globe2',
+          orderPage: 'platforms/web-traffic.html',
+          services: [
+            { id: '5713', name: 'Worldwide Website Traffic — Direct / Google', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Max Unlimited • Fast Start', required: ['Website URL', 'Quantity'] },
+            { id: '5714', name: 'Worldwide Website Traffic — Organic Search', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Max Unlimited • Fast Start', required: ['Website URL', 'Quantity'] },
+            { id: '5715', name: 'Worldwide Website Traffic — Social Media', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Max Unlimited • Fast Start', required: ['Website URL', 'Quantity'] },
+            { id: '5716', name: 'Worldwide Website Traffic — Niche Targeted', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Max Unlimited • Fast Start', required: ['Website URL', 'Quantity', 'Niche / Category'] },
+            { id: '5717', name: 'Worldwide Website Traffic — Keyword Search', unit: '1K', pricePKR: null, min: '1K', maxSpeed: 'Max Unlimited • Fast Start', required: ['Website URL', 'Quantity', 'Keywords'] }
+          ]
+        },
+        {
+          key: 'others',
+          name: 'Others (Google Maps, WhatsApp, Threads, Discord & More)',
+          shortName: 'Others',
+          icon: 'bi-grid-3x3-gap-fill',
+          orderPage: 'platforms/other.html',
+          services: [
+            // Google Maps
+            { id: 'GM-01', subPlatform: 'Google Maps', subIcon: 'bi-geo-alt-fill', name: 'Google Map Reviews', unit: '10 Reviews', pricePKR: null, min: '10', maxSpeed: 'Custom Reviews', required: ['Google Map Business Link', 'Quantity', 'Review Text'] },
+            // WhatsApp
+            { id: 'WA-01', subPlatform: 'WhatsApp', subIcon: 'bi-whatsapp', name: 'WhatsApp Channel Followers / Members', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Channel Link', 'Quantity'] },
+            { id: 'WA-02', subPlatform: 'WhatsApp', subIcon: 'bi-whatsapp', name: 'WhatsApp Channel Post Reactions', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Post Link', 'Quantity'] },
+            { id: 'WA-03', subPlatform: 'WhatsApp', subIcon: 'bi-whatsapp', name: 'WhatsApp Poll Votes', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Poll Post Link', 'Quantity', 'Option Number'] },
+            // Threads
+            { id: 'TH-01', subPlatform: 'Threads', subIcon: 'bi-threads', name: 'Threads Likes', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Post Link', 'Quantity'] },
+            { id: 'TH-02', subPlatform: 'Threads', subIcon: 'bi-threads', name: 'Threads Reshares', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Post Link', 'Quantity'] },
+            { id: 'TH-03', subPlatform: 'Threads', subIcon: 'bi-threads', name: 'Threads Comments', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Post Link', 'Quantity'] },
+            // Snack Video
+            { id: 'SV-01', subPlatform: 'Snack Video', subIcon: 'bi-play-circle-fill', name: 'Snack Video Likes + Views', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Video Link', 'Quantity'] },
+            { id: 'SV-02', subPlatform: 'Snack Video', subIcon: 'bi-play-circle-fill', name: 'Snack Video Shares', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Video Link', 'Quantity'] },
+            { id: 'SV-03', subPlatform: 'Snack Video', subIcon: 'bi-play-circle-fill', name: 'Snack Video Custom Comments', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Custom List', required: ['Video Link', 'Quantity', 'Comments List'] },
+            // Discord
+            { id: 'DC-01', subPlatform: 'Discord', subIcon: 'bi-discord', name: 'Discord Server Members', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Server Invite Link', 'Quantity'] },
+            { id: 'DC-02', subPlatform: 'Discord', subIcon: 'bi-discord', name: 'Discord Online Members', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Online Members', required: ['Server Invite Link', 'Quantity'] },
+            { id: 'DC-03', subPlatform: 'Discord', subIcon: 'bi-discord', name: 'Discord Server Boost', unit: '1 Boost', pricePKR: null, min: '2', maxSpeed: 'Server Level Boost', required: ['Server Invite Link', 'Quantity'] },
+            { id: 'DC-04', subPlatform: 'Discord', subIcon: 'bi-discord', name: 'Discord Reactions', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Message Link', 'Quantity'] },
+            // Twitch
+            { id: 'TW-01', subPlatform: 'Twitch', subIcon: 'bi-twitch', name: 'Twitch Followers', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Channel Link', 'Quantity'] },
+            { id: 'TW-02', subPlatform: 'Twitch', subIcon: 'bi-twitch', name: 'Twitch Live / Video Views', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Channel/Video Link', 'Quantity'] },
+            // Kick
+            { id: 'KK-01', subPlatform: 'Kick', subIcon: 'bi-broadcast', name: 'Kick Followers', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Channel Link', 'Quantity'] },
+            { id: 'KK-02', subPlatform: 'Kick', subIcon: 'bi-broadcast', name: 'Kick Live Stream Views', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Live Stream Link', 'Quantity'] },
+            // Pinterest
+            { id: 'PN-01', subPlatform: 'Pinterest', subIcon: 'bi-pinterest', name: 'Pinterest Followers / Repins', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Profile/Pin Link', 'Quantity'] },
+            // Reddit
+            { id: 'RD-01', subPlatform: 'Reddit', subIcon: 'bi-reddit', name: 'Reddit Upvotes / Members', unit: '1K', pricePKR: null, min: '500', maxSpeed: 'Fast Delivery', required: ['Post/Subreddit Link', 'Quantity'] }
+          ]
+        }
+      ];
+
+      // Read optional ?platform= or ?q= URL parameters
+      const urlParams = new URLSearchParams(window.location.search);
+      const paramPlatform = (urlParams.get('platform') || '').trim().toLowerCase();
+      if (paramPlatform && RATE_DATA.some(p => p.key === paramPlatform)) {
+        activePlatformFilter = paramPlatform;
+      }
+      const paramQuery = (urlParams.get('q') || '').trim();
+      if (paramQuery) {
+        searchQuery = paramQuery;
+      }
+
+      // Currency formatter
+      function formatRateHTML(unit, pricePKR) {
+        if (typeof pricePKR === 'number' && !isNaN(pricePKR)) {
+          const formatted = currentCurrency === 'USD'
+            ? `$${(pricePKR / USD_EXCHANGE_RATE).toFixed(2)} USD`
+            : `${pricePKR.toLocaleString('en-US')} PKR`;
+          return `<span class="rate-price-badge">${unit} = ${formatted}</span>`;
+        }
+        return `<span class="rate-ask-badge"><i class="bi bi-whatsapp"></i> ${unit} = Ask Rate</span>`;
+      }
+
+      // Build Platform Tabs
+      const filterBar = document.getElementById('platform-filter-bar');
+      function renderFilterTabs() {
+        const totalCount = RATE_DATA.reduce((sum, p) => sum + p.services.length, 0);
+        document.getElementById('total-services-badge').textContent = `${totalCount} Active Services • 19+ Platforms`;
+
+        const allBtn = `
+          <button type="button" class="platform-tab-btn ${activePlatformFilter === 'all' ? 'active' : ''}" data-filter="all">
+            <i class="bi bi-grid-fill"></i>
+            <span>All Platforms</span>
+            <span class="platform-tab-count">${totalCount}</span>
+          </button>`;
+
+        const platformBtns = RATE_DATA.map(plat => `
+          <button type="button" class="platform-tab-btn ${activePlatformFilter === plat.key ? 'active' : ''}" data-filter="${plat.key}">
+            <i class="bi ${plat.icon}"></i>
+            <span>${plat.shortName || plat.name}</span>
+            <span class="platform-tab-count">${plat.services.length}</span>
+          </button>`).join('');
+
+        filterBar.innerHTML = allBtn + platformBtns;
+
+        const activeTab = filterBar.querySelector('.platform-tab-btn.active');
+        if (activeTab) {
+          activeTab.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
+        }
+      }
+
+      filterBar.addEventListener('click', (e) => {
+        const btn = e.target.closest('.platform-tab-btn');
+        if (!btn) return;
+        activePlatformFilter = btn.dataset.filter;
+        renderFilterTabs();
+        renderRateSections();
+      });
+
+      // Render Rate Tables
+      const sectionsContainer = document.getElementById('rates-sections-container');
+      function renderRateSections() {
+        const q = searchQuery.trim().toLowerCase();
+        let totalMatches = 0;
+
+        const html = RATE_DATA
+          .filter(plat => activePlatformFilter === 'all' || plat.key === activePlatformFilter)
+          .map(plat => {
+            const matchedServices = plat.services.filter(srv => {
+              if (!q) return true;
+              const hay = [
+                srv.id,
+                srv.name,
+                srv.unit,
+                srv.min,
+                srv.maxSpeed,
+                srv.subPlatform || '',
+                plat.name,
+                ...(srv.required || [])
+              ].join(' ').toLowerCase();
+              return hay.includes(q);
+            });
+
+            if (matchedServices.length === 0) return '';
+            totalMatches += matchedServices.length;
+
+            const rowsHtml = matchedServices.map(srv => {
+              const reqChips = srv.required.map(req =>
+                `<span class="req-chip"><i class="bi bi-check2"></i>${req}</span>`
+              ).join('');
+
+              const subBadge = srv.subPlatform
+                ? `<div><span class="sub-platform-badge"><i class="bi ${srv.subIcon}"></i> ${srv.subPlatform}</span></div>`
+                : '';
+
+              const orderUrl = `${plat.orderPage}?id=${encodeURIComponent(srv.id)}`;
+
+              return `
+                <tr>
+                  <td><span class="rate-id-pill">#${srv.id}</span></td>
+                  <td>
+                    ${subBadge}
+                    <div class="table-product-name text-wrap" style="max-width: 310px;">${srv.name}</div>
+                  </td>
+                  <td>${formatRateHTML(srv.unit, srv.pricePKR)}</td>
+                  <td>
+                    <div class="limits-stack">
+                      <span><strong>Min:</strong> ${srv.min}</span>
+                      <span class="text-muted-green">${srv.maxSpeed}</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="req-chip-list">${reqChips}</div>
+                  </td>
+                  <td class="text-end">
+                    <a href="${orderUrl}" class="btn-custom btn-custom-primary btn-custom-sm">
+                      <i class="bi bi-bag-check"></i> Order
+                    </a>
+                  </td>
+                </tr>`;
+            }).join('');
+
+            return `
+              <div class="table-card-custom mb-4">
+                <div class="rate-section-header">
+                  <div class="rate-section-title-wrap">
+                    <div class="rate-section-icon"><i class="bi ${plat.icon}"></i></div>
+                    <div>
+                      <h2 class="card-title mb-0">${plat.name}</h2>
+                      <div class="fs-xs text-muted-green fw-semibold">${matchedServices.length} Service${matchedServices.length > 1 ? 's' : ''} Available</div>
+                    </div>
+                  </div>
+                  <a href="${plat.orderPage}" class="btn-custom btn-custom-secondary btn-custom-sm">
+                    <span>Open ${plat.shortName || plat.name} Order Page</span>
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+
+                <div class="table-responsive">
+                  <table class="table-custom">
+                    <thead>
+                      <tr>
+                        <th>Order ID</th>
+                        <th>Service Name</th>
+                        <th>Rate (${currentCurrency})</th>
+                        <th>Min / Max &amp; Speed</th>
+                        <th>Required Details</th>
+                        <th class="text-end">Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      ${rowsHtml}
+                    </tbody>
+                  </table>
+                </div>
+              </div>`;
+          }).join('');
+
+        if (totalMatches === 0) {
+          sectionsContainer.innerHTML = `
+            <div class="card text-center py-5">
+              <div class="mb-2"><i class="bi bi-search empty-state-icon"></i></div>
+              <h5 class="fw-bold mb-1">No matching services found</h5>
+              <p class="text-muted-green fs-xs mb-3">No Order ID or service matched "${escapeHTML(searchQuery)}".</p>
+              <div>
+                <button type="button" class="btn-custom btn-custom-primary btn-custom-sm" id="reset-all-filters-btn">
+                  Reset Filters
+                </button>
+              </div>
+            </div>`;
+          const resetBtn = document.getElementById('reset-all-filters-btn');
+          if (resetBtn) {
+            resetBtn.addEventListener('click', () => {
+              searchQuery = '';
+              activePlatformFilter = 'all';
+              searchInput.value = '';
+              searchIcon.className = 'bi bi-search';
+              renderFilterTabs();
+              renderRateSections();
+            });
+          }
+          return;
+        }
+
+        sectionsContainer.innerHTML = html;
+      }
+
+      // Currency Switcher Events
+      const btnCurrPkr = document.getElementById('btn-curr-pkr');
+      const btnCurrUsd = document.getElementById('btn-curr-usd');
+
+      btnCurrPkr.addEventListener('click', () => {
+        currentCurrency = 'PKR';
+        btnCurrPkr.classList.add('active');
+        btnCurrUsd.classList.remove('active');
+        renderRateSections();
+      });
+
+      btnCurrUsd.addEventListener('click', () => {
+        currentCurrency = 'USD';
+        btnCurrUsd.classList.add('active');
+        btnCurrPkr.classList.remove('active');
+        renderRateSections();
+      });
+
+      // Live Search Input
+      const searchInput = document.getElementById('rate-search-input');
+      const clearSearchBtn = document.getElementById('clear-rate-search');
+      const searchIcon = document.getElementById('rate-search-icon');
+
+      if (searchQuery) {
+        searchInput.value = searchQuery;
+        searchIcon.className = 'bi bi-x-lg';
+      }
+
+      searchInput.addEventListener('input', () => {
+        searchQuery = searchInput.value;
+        searchIcon.className = searchQuery.length > 0 ? 'bi bi-x-lg' : 'bi bi-search';
+        renderRateSections();
+      });
+
+      clearSearchBtn.addEventListener('click', () => {
+        if (searchQuery.length > 0) {
+          searchQuery = '';
+          searchInput.value = '';
+          searchIcon.className = 'bi bi-search';
+          renderRateSections();
+        } else {
+          searchInput.focus();
+        }
+      });
+
+      // Sidebar & Fullscreen Controls
+      const sidebar = document.getElementById('sidebar');
+      const mobileToggleBtn = document.getElementById('sidebar-toggle');
+      const desktopToggleBtn = document.getElementById('desktop-sidebar-toggle');
+
+      const overlay = document.createElement('div');
+      overlay.className = 'sidebar-overlay';
+      document.body.appendChild(overlay);
+
+      if (mobileToggleBtn && sidebar) {
+        mobileToggleBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          sidebar.classList.toggle('show');
+          overlay.classList.toggle('show', sidebar.classList.contains('show'));
+        });
+        overlay.addEventListener('click', () => {
+          sidebar.classList.remove('show');
+          overlay.classList.remove('show');
+        });
+      }
+
+      document.querySelectorAll('.sidebar-menu-link').forEach(link => {
+        link.addEventListener('click', () => {
+          if (window.innerWidth <= 1200 && sidebar) {
+            sidebar.classList.remove('show');
+            overlay.classList.remove('show');
+          }
+        });
+      });
+
+      if (desktopToggleBtn) {
+        desktopToggleBtn.addEventListener('click', () => {
+          document.body.classList.toggle('sidebar-minimized');
+          const icon = desktopToggleBtn.querySelector('i');
+          if (icon) {
+            icon.className = document.body.classList.contains('sidebar-minimized')
+              ? 'bi bi-chevron-bar-right'
+              : 'bi bi-chevron-bar-left';
+          }
+        });
+      }
+
+      const fullscreenBtn = document.getElementById('btn-fullscreen');
+      if (fullscreenBtn) {
+        fullscreenBtn.addEventListener('click', () => {
+          if (!document.fullscreenElement) {
+            document.documentElement.requestFullscreen().catch(() => {});
+          } else {
+            document.exitFullscreen().catch(() => {});
+          }
+        });
+        document.addEventListener('fullscreenchange', () => {
+          const icon = fullscreenBtn.querySelector('i');
+          if (icon) {
+            icon.className = document.fullscreenElement ? 'bi bi-fullscreen-exit' : 'bi bi-arrows-fullscreen';
+          }
+        });
+      }
+
+      // Initialize
+      renderFilterTabs();
+      renderRateSections();
+    });
+  </script>
+</body>
+
+</html>

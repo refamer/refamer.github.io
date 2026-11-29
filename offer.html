@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Special Bundle Offers &amp; 300 PKR Free Reward — Refame | Fame On Demand</title>
+
+  <!-- Primary SEO Meta Tags -->
+  <meta name="title" content="Special Bundle Offers &amp; 300 PKR Free Reward — Refame">
+  <meta name="description" content="Grab limited-time Instagram, Facebook, and TikTok bundle deals up to 80% OFF, or complete 3 orders in 7 days to claim 300 PKR FREE on Refame.">
+  <meta name="keywords" content="Refame offers, Instagram bundle PKR, Facebook watch time offer, TikTok views likes deal, 300 PKR free SMM, Atif Effects">
+  <meta name="author" content="Atif Effects">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#F4F6F5">
+
+  <!-- Open Graph / WhatsApp Link Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Refame">
+  <meta property="og:title" content="Special Bundle Offers &amp; 300 PKR Free — Refame">
+  <meta property="og:description" content="Up to 80% OFF on Instagram, Facebook &amp; TikTok bundles + 300 PKR Free Loyalty Reward. One-click receipt download &amp; WhatsApp checkout.">
+  <meta property="og:image" content="assets/images/favicon.ico">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Special Bundle Offers &amp; 300 PKR Free — Refame">
+  <meta name="twitter:description" content="Up to 80% OFF on Instagram, Facebook &amp; TikTok bundles + 300 PKR Free Loyalty Reward.">
+  <meta name="twitter:image" content="assets/images/favicon.ico">
+
+  <!-- Favicon & Apple Touch Icon -->
+  <link rel="icon" href="assets/images/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/images/favicon.ico">
+
+  <!-- Shared Master Stylesheets -->
+  <link rel="stylesheet" href="assets/libs/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/libs/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/storefront.css">
+
+  <!-- Simple Offer Cards Styling -->
+  <style>
+    .offer-grid-card {
+      background-color: #FFFFFF;
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-xxl);
+      padding: 1.65rem;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.25s ease,
+                  box-shadow 0.25s ease;
+    }
+
+    .offer-grid-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--brand-forest-medium);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .offer-grid-card.featured-loyalty {
+      background: linear-gradient(155deg, #051C12 0%, #093825 100%);
+      border-color: var(--brand-lime);
+      color: #FFFFFF;
+    }
+
+    .offer-card-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .offer-platform-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background-color: var(--bs-body-bg);
+      color: var(--brand-forest-dark);
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 0.36rem 0.85rem;
+      border-radius: 50rem;
+    }
+
+    .offer-platform-pill i {
+      font-size: 0.95rem;
+      color: var(--brand-forest-medium);
+    }
+
+    .featured-loyalty .offer-platform-pill {
+      background-color: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+    }
+
+    .featured-loyalty .offer-platform-pill i {
+      color: var(--brand-lime);
+    }
+
+    .offer-discount-tag {
+      background-color: var(--brand-lime);
+      color: var(--brand-forest-dark);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 0.32rem 0.75rem;
+      border-radius: 50rem;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .offer-card-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      line-height: 1.32;
+      color: var(--text-main);
+      margin-bottom: 0.45rem;
+    }
+
+    .featured-loyalty .offer-card-title {
+      color: #FFFFFF;
+    }
+
+    .offer-card-sub {
+      font-size: 0.83rem;
+      color: var(--text-muted-green);
+      margin-bottom: 1.15rem;
+      line-height: 1.45;
+    }
+
+    .featured-loyalty .offer-card-sub {
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .offer-price-box {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+      background-color: var(--bs-body-bg);
+      padding: 0.85rem 1.1rem;
+      border-radius: var(--radius-xl);
+      margin-bottom: 1.15rem;
+    }
+
+    .featured-loyalty .offer-price-box {
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(180, 241, 5, 0.25);
+    }
+
+    .offer-price-current {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--brand-forest-medium);
+      line-height: 1;
+    }
+
+    .featured-loyalty .offer-price-current {
+      color: var(--brand-lime);
+    }
+
+    .offer-price-strike {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--sys-red);
+      text-decoration: line-through;
+      opacity: 0.88;
+    }
+
+    .offer-save-note {
+      margin-left: auto;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--sys-green);
+      background-color: rgba(34, 197, 94, 0.12);
+      padding: 0.22rem 0.6rem;
+      border-radius: 50rem;
+    }
+
+    .featured-loyalty .offer-save-note {
+      background-color: rgba(180, 241, 5, 0.16);
+      color: var(--brand-lime);
+    }
+
+    .offer-perks-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.25rem 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .offer-perks-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .offer-perks-list li i {
+      color: var(--sys-green);
+      font-size: 0.95rem;
+      margin-top: 1px;
+      flex-shrink: 0;
+    }
+
+    .featured-loyalty .offer-perks-list li {
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .featured-loyalty .offer-perks-list li i {
+      color: var(--brand-lime);
+    }
+
+    .offer-input-wrap {
+      margin-bottom: 1rem;
+    }
+
+    .featured-loyalty .form-label-custom {
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .featured-loyalty .input-group-custom,
+    .featured-loyalty .form-select-custom {
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-buy-offer {
+      width: 100%;
+      padding: 0.85rem 1.25rem;
+      font-size: 0.92rem;
+      font-weight: 800;
+      border-radius: var(--radius-xl);
+    }
+
+    .redirect-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: #DCFCE7;
+      color: #166534;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.45rem 0.9rem;
+      border-radius: 50rem;
+    }
+
+    @media (max-width: 576px) {
+      .offer-grid-card {
+        padding: 1.25rem;
+        border-radius: var(--radius-xl);
+      }
+
+      .offer-card-title {
+        font-size: 1.12rem;
+      }
+
+      .offer-price-current {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "OfferCatalog",
+    "name": "Refame Special Bundle Offers & Loyalty Rewards",
+    "description": "Discounted Instagram, Facebook, and TikTok growth bundle packages plus a 300 PKR free loyalty reward.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Refame — Atif Effects"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- ==========================================
+       START: Sidebar Component
+       ========================================== -->
+  <aside class="sidebar-wrapper" id="sidebar">
+    <!-- Brand Logo / Identity -->
+    <a href="index.html" class="sidebar-brand">
+      <i class="bi bi-asterisk"></i>
+      <span>Refame</span>
+    </a>
+
+    <!-- Navigation Menu -->
+    <div class="flex-grow-1 overflow-y-auto">
+      <!-- Group: Menu -->
+      <div class="sidebar-menu-section">
+        <div class="sidebar-menu-title">Menu</div>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="index.html" class="sidebar-menu-link" id="menu-overview" title="Home">
+              <i class="bi bi-grid-fill"></i>
+              <span>Home</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Group: Platforms -->
+      <div class="sidebar-menu-section">
+        <div class="sidebar-menu-title">Platforms</div>
+        <ul class="sidebar-menu-list" id="platform-sidebar-menu">
+          <!-- Primary Platforms -->
+          <li class="sidebar-menu-item">
+            <a href="platforms/ig.html" class="sidebar-menu-link" id="menu-instagram" title="Instagram">
+              <i class="bi bi-instagram"></i>
+              <span>Instagram</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/fb.html" class="sidebar-menu-link" id="menu-facebook" title="Facebook">
+              <i class="bi bi-facebook"></i>
+              <span>Facebook</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/snapchat.html" class="sidebar-menu-link" id="menu-snapchat" title="Snapchat">
+              <i class="bi bi-snapchat"></i>
+              <span>Snapchat</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/yt.html" class="sidebar-menu-link" id="menu-youtube" title="YouTube">
+              <i class="bi bi-youtube"></i>
+              <span>YouTube</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/tiktok.html" class="sidebar-menu-link" id="menu-tiktok" title="TikTok">
+              <i class="bi bi-tiktok"></i>
+              <span>TikTok</span>
+            </a>
+          </li>
+
+          <!-- Divider Line 1 -->
+          <li class="sidebar-menu-divider" role="separator"></li>
+
+          <!-- Secondary Platforms -->
+          <li class="sidebar-menu-item">
+            <a href="platforms/twitter.html" class="sidebar-menu-link" id="menu-twitter" title="Twitter">
+              <i class="bi bi-twitter-x"></i>
+              <span>Twitter</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/spotify.html" class="sidebar-menu-link" id="menu-spotify" title="Spotify">
+              <i class="bi bi-spotify"></i>
+              <span>Spotify</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/linkedin.html" class="sidebar-menu-link" id="menu-linkedin" title="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/telegram.html" class="sidebar-menu-link" id="menu-telegram" title="Telegram">
+              <i class="bi bi-telegram"></i>
+              <span>Telegram</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/web-traffic.html" class="sidebar-menu-link" id="menu-web-traffic" title="Web Traffic">
+              <i class="bi bi-globe2"></i>
+              <span>Web Traffic</span>
+            </a>
+          </li>
+
+          <!-- Divider Line 2 -->
+          <li class="sidebar-menu-divider" role="separator"></li>
+
+          <!-- Others Group -->
+          <li class="sidebar-menu-item">
+            <a href="platforms/other.html" class="sidebar-menu-link" id="menu-others" title="Others">
+              <i class="bi bi-grid-3x3-gap-fill"></i>
+              <span>Others</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Group: More -->
+      <div class="sidebar-menu-section">
+        <div class="sidebar-menu-title">More</div>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="offer.html" class="sidebar-menu-link active" id="menu-offers" title="Special Offers">
+              <i class="bi bi-gift-fill"></i>
+              <span>Special Offers</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="rates.html" class="sidebar-menu-link" id="menu-basictables" title="Rate List">
+              <i class="bi bi-table"></i>
+              <span>Rate List</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+  <!-- ==========================================
+       END: Sidebar Component
+       ========================================== -->
+
+
+  <!-- ==========================================
+       START: Main Content Area
+       ========================================== -->
+  <div class="main-wrapper">
+
+    <!-- Top Navbar -->
+    <header class="navbar-custom">
+      <div class="navbar-left">
+        <button class="btn-desktop-toggle d-none d-xl-flex align-items-center justify-content-center"
+          id="desktop-sidebar-toggle" aria-label="Minimize Sidebar">
+          <i class="bi bi-chevron-bar-left"></i>
+        </button>
+
+        <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle Navigation">
+          <i class="bi bi-list"></i>
+        </button>
+
+        <div class="dropdown">
+          <button class="btn-quick-action dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"
+            id="offer-switcher-dropdown">
+            <i class="bi bi-gift-fill"></i>
+            <span>Special Offers</span>
+            <i class="bi bi-chevron-down ms-1" style="font-size: 0.7rem;"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-quick-action" aria-labelledby="offer-switcher-dropdown">
+            <li class="dropdown-header">Switch Platform</li>
+            <li><a class="dropdown-item" href="platforms/ig.html"><i class="bi bi-instagram"></i> Instagram</a></li>
+            <li><a class="dropdown-item" href="platforms/fb.html"><i class="bi bi-facebook"></i> Facebook</a></li>
+            <li><a class="dropdown-item" href="platforms/snapchat.html"><i class="bi bi-snapchat"></i> Snapchat</a></li>
+            <li><a class="dropdown-item" href="platforms/yt.html"><i class="bi bi-youtube"></i> YouTube</a></li>
+            <li><a class="dropdown-item" href="platforms/tiktok.html"><i class="bi bi-tiktok"></i> TikTok</a></li>
+            <li><a class="dropdown-item" href="platforms/twitter.html"><i class="bi bi-twitter-x"></i> Twitter</a></li>
+            <li><a class="dropdown-item" href="platforms/spotify.html"><i class="bi bi-spotify"></i> Spotify</a></li>
+            <li><a class="dropdown-item" href="platforms/linkedin.html"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
+            <li><a class="dropdown-item" href="platforms/telegram.html"><i class="bi bi-telegram"></i> Telegram</a></li>
+            <li><a class="dropdown-item" href="platforms/web-traffic.html"><i class="bi bi-globe2"></i> Web Traffic</a></li>
+            <li><a class="dropdown-item" href="platforms/other.html"><i class="bi bi-grid-3x3-gap-fill"></i> Others</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="rates.html"><i class="bi bi-table"></i> Rate List</a></li>
+            <li><a class="dropdown-item" href="index.html"><i class="bi bi-grid-fill"></i> Back to Home</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="navbar-search-wrapper">
+        <input type="text" class="navbar-search-input" placeholder="Filter offers (Instagram, Facebook, TikTok, Free)..."
+          id="offer-search-input" autocomplete="off">
+        <button class="navbar-search-btn" type="button" id="clear-offer-search" aria-label="Search Offers">
+          <i class="bi bi-search" id="offer-search-icon"></i>
+        </button>
+      </div>
+
+      <div class="navbar-actions">
+        <div class="currency-switcher" role="group" aria-label="Currency Switcher">
+          <button type="button" class="currency-btn active" data-currency="PKR" id="btn-curr-pkr">PKR</button>
+          <button type="button" class="currency-btn" data-currency="USD" id="btn-curr-usd">USD</button>
+        </div>
+
+        <button class="navbar-action-btn d-none d-sm-flex" type="button" aria-label="Toggle Fullscreen"
+          id="btn-fullscreen" title="Fullscreen">
+          <i class="bi bi-arrows-fullscreen"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header mb-3 mb-md-4 anim-reveal">
+      <div>
+        <h1 class="page-title">Hot Bundle Offers &amp; Rewards</h1>
+        <p class="page-subtitle">Tap <strong>Buy Now</strong> on any card to auto-save your official PNG receipt and jump straight to WhatsApp.</p>
+      </div>
+      <nav aria-label="breadcrumb" class="d-none d-sm-block">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html" class="text-muted-green">Home</a></li>
+          <li class="breadcrumb-item active text-main fw-bold" aria-current="page">Special Offers</li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- Simple Offer Cards Grid -->
+    <div class="row g-4 mb-4 anim-reveal anim-delay-1" id="offers-cards-grid">
+
+      <!-- CARD 1: Instagram Bundle (80% OFF) -->
+      <div class="col-12 col-md-6 offer-card-col" data-keywords="instagram insta reel views shares 80% 340">
+        <div class="offer-grid-card">
+          <div>
+            <div class="offer-card-header-row">
+              <span class="offer-platform-pill">
+                <i class="bi bi-instagram"></i> Instagram Viral Pack
+              </span>
+              <span class="offer-discount-tag">80% OFF</span>
+            </div>
+
+            <h2 class="offer-card-title">10K Insta Reel Views + 5K Shares</h2>
+            <p class="offer-card-sub">Boost your Reel algorithm reach with 10,000 views and 5,000 shares combined at a massive 80% discount.</p>
+
+            <div class="offer-price-box">
+              <span class="offer-price-current" data-pkr="340">340 PKR</span>
+              <span class="offer-price-strike" data-pkr="1680">1,680 PKR</span>
+              <span class="offer-save-note" data-save-pkr="1340">Save 1,340 PKR</span>
+            </div>
+
+            <ul class="offer-perks-list">
+              <li><i class="bi bi-check-circle-fill"></i><span>10,000 High-Speed Instagram Reel Views</span></li>
+              <li><i class="bi bi-check-circle-fill"></i><span>5,000 Real-Looking Post/Reel Shares</span></li>
+              <li><i class="bi bi-check-circle-fill"></i><span>Instant Start • No Password Required</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="offer-input-wrap">
+              <label for="link-offer-1" class="form-label-custom fs-xs">Instagram Reel / Post Link <span class="text-danger">*</span></label>
+              <div class="input-group-custom">
+                <span class="input-group-text-custom"><i class="bi bi-link-45deg"></i></span>
+                <input type="text" class="form-control-custom" id="link-offer-1" placeholder="https://www.instagram.com/reel/...">
+                <button type="button" class="btn-paste-link" data-paste-target="link-offer-1" data-error-target="err-offer-1">
+                  <i class="bi bi-clipboard"></i> Paste
+                </button>
+              </div>
+              <div class="form-feedback-custom invalid-custom d-none" id="err-offer-1">
+                <i class="bi bi-exclamation-circle-fill me-1"></i> Please paste your Instagram Reel/Post link first.
+              </div>
+            </div>
+
+            <button type="button" class="btn-custom btn-custom-primary btn-buy-offer btn-cta-sheen" data-offer-id="offer-1">
+              <i class="bi bi-bag-check-fill"></i>
+              <span>Buy Now — Save Receipt &amp; WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2: Facebook Monetization Bundle (26% OFF) -->
+      <div class="col-12 col-md-6 offer-card-col" data-keywords="facebook fb followers watch time 60k monetization 26% 680">
+        <div class="offer-grid-card">
+          <div>
+            <div class="offer-card-header-row">
+              <span class="offer-platform-pill">
+                <i class="bi bi-facebook"></i> Facebook Monetization Combo
+              </span>
+              <span class="offer-discount-tag">26% OFF</span>
+            </div>
+
+            <h2 class="offer-card-title">1K Facebook Followers + 60K Mins Watch Time</h2>
+            <p class="offer-card-sub">Complete starter monetization pack for your Facebook Page or Professional Profile with high retention.</p>
+
+            <div class="offer-price-box">
+              <span class="offer-price-current" data-pkr="680">680 PKR</span>
+              <span class="offer-price-strike" data-pkr="920">920 PKR</span>
+              <span class="offer-save-note" data-save-pkr="240">Save 240 PKR</span>
+            </div>
+
+            <ul class="offer-perks-list">
+              <li><i class="bi bi-check-circle-fill"></i><span>1,000 Facebook Page / Profile Followers</span></li>
+              <li><i class="bi bi-check-circle-fill"></i><span>60,000 Minutes Watch Time (In-Stream Ready)</span></li>
+              <li><i class="bi bi-check-circle-fill"></i><span>Safe Delivery • Public Page / Video Link</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="offer-input-wrap">
+              <label for="link-offer-2" class="form-label-custom fs-xs">Facebook Page / Video Link <span class="text-danger">*</span></label>
+              <div class="input-group-custom">
+                <span class="input-group-text-custom"><i class="bi bi-link-45deg"></i></span>
+                <input type="text" class="form-control-custom" id="link-offer-2" placeholder="https://www.facebook.com/...">
+                <button type="button" class="btn-paste-link" data-paste-target="link-offer-2" data-error-target="err-offer-2">
+                  <i class="bi bi-clipboard"></i> Paste
+                </button>
+              </div>
+              <div class="form-feedback-custom invalid-custom d-none" id="err-offer-2">
+                <i class="bi bi-exclamation-circle-fill me-1"></i> Please paste your Facebook Page or Video link first.
+              </div>
+            </div>
+
+            <button type="button" class="btn-custom btn-custom-primary btn-buy-offer btn-cta-sheen" data-offer-id="offer-2">
+              <i class="bi bi-bag-check-fill"></i>
+              <span>Buy Now — Save Receipt &amp; WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3: TikTok ForYou Boost Bundle (20% OFF) -->
+      <div class="col-12 col-md-6 offer-card-col" data-keywords="tiktok views likes foryou fyp 20% 480">
+        <div class="offer-grid-card">
+          <div>
+            <div class="offer-card-header-row">
+              <span class="offer-platform-pill">
+                <i class="bi bi-tiktok"></i> TikTok ForYou Boost
+              </span>
+              <span class="offer-discount-tag">20% OFF</span>
+            </div>
+
+            <h2 class="offer-card-title">1K TikTok Views + 1K TikTok Likes</h2>
+            <p class="offer-card-sub">Balanced engagement ratio (1:1 views &amp; likes) to push your TikTok video onto the ForYou feed.</p>
+
+            <div class="offer-price-box">
+              <span class="offer-price-current" data-pkr="480">480 PKR</span>
+              <span class="offer-price-strike" data-pkr="600">600 PKR</span>
+              <span class="offer-save-note" data-save-pkr="120">Save 120 PKR</span>
+            </div>
+
+            <ul class="offer-perks-list">
+              <li><i class="bi bi-check-circle-fill"></i><span>1,000 Fast TikTok Video Views</span></li>
+              <li><i class="bi bi-check-circle-fill"></i><span>1,000 TikTok Video Likes</span></li>
+              <li><i class="bi bi-check-circle-fill"></i><span>Instant Start • Public Video Link Only</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="offer-input-wrap">
+              <label for="link-offer-3" class="form-label-custom fs-xs">TikTok Video Link <span class="text-danger">*</span></label>
+              <div class="input-group-custom">
+                <span class="input-group-text-custom"><i class="bi bi-link-45deg"></i></span>
+                <input type="text" class="form-control-custom" id="link-offer-3" placeholder="https://www.tiktok.com/@user/video/...">
+                <button type="button" class="btn-paste-link" data-paste-target="link-offer-3" data-error-target="err-offer-3">
+                  <i class="bi bi-clipboard"></i> Paste
+                </button>
+              </div>
+              <div class="form-feedback-custom invalid-custom d-none" id="err-offer-3">
+                <i class="bi bi-exclamation-circle-fill me-1"></i> Please paste your TikTok video link first.
+              </div>
+            </div>
+
+            <button type="button" class="btn-custom btn-custom-primary btn-buy-offer btn-cta-sheen" data-offer-id="offer-3">
+              <i class="bi bi-bag-check-fill"></i>
+              <span>Buy Now — Save Receipt &amp; WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 4: 3 Orders Loyalty Free Reward (300 PKR FREE) -->
+      <div class="col-12 col-md-6 offer-card-col" data-keywords="free 300 pkr loyalty reward 3 orders 7 days whatsapp instagram facebook tiktok">
+        <div class="offer-grid-card featured-loyalty">
+          <div>
+            <div class="offer-card-header-row">
+              <span class="offer-platform-pill">
+                <i class="bi bi-gift-fill"></i> Loyalty Reward Offer
+              </span>
+              <span class="offer-discount-tag">100% FREE</span>
+            </div>
+
+            <h2 class="offer-card-title">Complete 3 Orders &amp; Get 300 PKR FREE!</h2>
+            <p class="offer-card-sub">Claim any service worth <strong>300 PKR FREE</strong> on <strong>Instagram, Facebook, or TikTok</strong> once you complete 3 orders.</p>
+
+            <div class="offer-price-box">
+              <span class="offer-price-current" data-pkr="0">0 PKR</span>
+              <span class="offer-price-strike" data-pkr="300">300 PKR</span>
+              <span class="offer-save-note" data-save-pkr="300">300 PKR Free Credit</span>
+            </div>
+
+            <ul class="offer-perks-list">
+              <li><i class="bi bi-check-circle-fill"></i><span>Complete <strong>3 orders within 7 days</strong> from the <strong>same WhatsApp number</strong>.</span></li>
+              <li><i class="bi bi-check-circle-fill"></i><span>Valid on <strong>Instagram, Facebook, or TikTok</strong> (any 300 PKR package).</span></li>
+              <li><i class="bi bi-whatsapp"></i><span>Keep your <strong>payment screenshots &amp; WhatsApp chat</strong> for instant verification.</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="row g-2 offer-input-wrap">
+              <div class="col-5">
+                <label for="free-platform-select" class="form-label-custom fs-xs">Free Platform</label>
+                <select class="form-select-custom" id="free-platform-select">
+                  <option value="Instagram">Instagram</option>
+                  <option value="Facebook">Facebook</option>
+                  <option value="TikTok">TikTok</option>
+                </select>
+              </div>
+              <div class="col-7">
+                <label for="link-offer-4" class="form-label-custom fs-xs">Target Link / @Handle <span class="text-danger">*</span></label>
+                <div class="input-group-custom">
+                  <input type="text" class="form-control-custom" id="link-offer-4" placeholder="Paste link or @username">
+                  <button type="button" class="btn-paste-link" data-paste-target="link-offer-4" data-error-target="err-offer-4" title="Paste">
+                    <i class="bi bi-clipboard"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-feedback-custom invalid-custom d-none" id="err-offer-4" style="color: #FCA5A5;">
+                  <i class="bi bi-exclamation-circle-fill me-1"></i> Please enter the link or @username for your free 300 PKR reward.
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="btn-custom btn-custom-secondary btn-buy-offer btn-cta-sheen" data-offer-id="offer-4">
+              <i class="bi bi-gift-fill"></i>
+              <span>Claim 300 PKR Free — Save Receipt &amp; WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Empty Filter State -->
+      <div class="col-12 d-none" id="offers-empty-state">
+        <div class="card text-center py-5 mb-0">
+          <div class="mb-2">
+            <i class="bi bi-search fs-2 text-muted-green"></i>
+          </div>
+          <h3 class="h5 fw-bold mb-1">No matching bundle offer found</h3>
+          <p class="text-muted-green fs-xs mb-3">Try searching for Instagram, Facebook, TikTok, or Free Reward — or browse all services in the Rate List.</p>
+          <div class="d-flex justify-content-center gap-2 flex-wrap">
+            <button type="button" class="btn-custom btn-custom-primary btn-custom-sm" id="btn-reset-offer-filter">
+              Show All Offers
+            </button>
+            <a href="rates.html" class="btn-custom btn-custom-light btn-custom-sm">
+              Open Full Rate List
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- END: Offer Cards Grid -->
+
+    <!-- Footer -->
+    <footer class="footer-custom">
+      <div class="footer-left">
+        <span class="footer-logo">
+          <i class="bi bi-asterisk"></i> Refame
+        </span>
+        <span class="footer-separator">|</span>
+        <span class="footer-copy">&copy; 2026 <strong>Refame</strong> — Fame On Demand by <strong>Atif Effects</strong></span>
+      </div>
+      <div class="footer-right">
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="offer.html" class="footer-link">Special Offers</a></li>
+          <li><a href="platforms/ig.html" class="footer-link">Instagram</a></li>
+          <li><a href="rates.html" class="footer-link">Rate List <span class="status-dot"></span></a></li>
+        </ul>
+      </div>
+    </footer>
+
+  </div>
+  <!-- ==========================================
+       END: Main Content Area
+       ========================================== -->
+
+  <!-- Receipt Saved & WhatsApp Redirect Modal -->
+  <div class="modal fade" id="offerReceiptModal" tabindex="-1" aria-labelledby="offerModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered receipt-modal-dialog">
+      <div class="modal-content receipt-modal-content">
+        <div class="modal-header border-0 pb-0 pt-3 px-4">
+          <div>
+            <span class="badge rounded-pill mb-1"
+              style="background-color: var(--brand-lime); color: var(--brand-forest-dark); font-weight: 800; font-size: 0.7rem;">
+              <i class="bi bi-check-circle-fill me-1"></i> RECEIPT IMAGE SAVED
+            </span>
+            <h5 class="modal-title fw-bold" id="offerModalLabel">Redirecting to WhatsApp...</h5>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body p-3 p-sm-4 text-center">
+          <div class="mb-3">
+            <span class="redirect-status-pill" id="redirect-status-text">
+              <i class="bi bi-whatsapp"></i> Opening WhatsApp in 1 second...
+            </span>
+          </div>
+
+          <div class="receipt-preview-stage mb-3">
+            <img src="" alt="Refame Offer Receipt" id="offer-receipt-preview" class="receipt-preview-img">
+          </div>
+
+          <div class="d-grid gap-2">
+            <a href="#" target="_blank" rel="noopener noreferrer"
+              class="btn-custom btn-whatsapp-vip btn-custom-lg" id="btn-manual-whatsapp">
+              <i class="bi bi-whatsapp"></i>
+              <span>Open WhatsApp &amp; Attach Receipt</span>
+            </a>
+
+            <button type="button" class="btn-custom btn-custom-light btn-custom-sm" id="btn-redownload-receipt">
+              <i class="bi bi-download"></i>
+              <span>Save Receipt Image Again</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden High-DPI Receipt Canvas -->
+  <canvas id="offer-receipt-canvas" width="900" height="1180" style="display: none;"></canvas>
+
+  <!-- Bootstrap JS -->
+  <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Offers Receipt Generator & Auto-WhatsApp Redirect Controller -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // 1. GLOBAL SETTINGS (Update your WhatsApp number here)
+      const WHATSAPP_NUMBER = '923212703615';
+      const USD_EXCHANGE_RATE = 276.72;
+
+      let currentCurrency = 'PKR';
+      let lastReceiptDataUrl = '';
+      let lastReceiptFilename = 'Refame-Offer-Receipt.png';
+      let redirectTimer = null;
+
+      const OFFERS = {
+        'offer-1': {
+          code: 'IG-VIRAL-80',
+          platform: 'Instagram',
+          title: '10K Insta Reel Views + 5K Shares',
+          breakdown: '10,000 Reel Views + 5,000 Shares (80% OFF Bundle)',
+          discountBadge: '80% OFF BUNDLE',
+          pricePKR: 340,
+          oldPKR: 1680,
+          inputId: 'link-offer-1',
+          errorId: 'err-offer-1',
+          linkLabel: 'Instagram Reel / Post Link'
+        },
+        'offer-2': {
+          code: 'FB-MONETIZE-26',
+          platform: 'Facebook',
+          title: '1K Facebook Followers + 60K Mins Watch Time',
+          breakdown: '1,000 Followers + 60,000 Mins Watch Time (26% OFF)',
+          discountBadge: '26% OFF COMBO',
+          pricePKR: 680,
+          oldPKR: 920,
+          inputId: 'link-offer-2',
+          errorId: 'err-offer-2',
+          linkLabel: 'Facebook Page / Video Link'
+        },
+        'offer-3': {
+          code: 'TT-FYP-20',
+          platform: 'TikTok',
+          title: '1K TikTok Views + 1K TikTok Likes',
+          breakdown: '1,000 Video Views + 1,000 Video Likes (20% OFF)',
+          discountBadge: '20% OFF COMBO',
+          pricePKR: 480,
+          oldPKR: 600,
+          inputId: 'link-offer-3',
+          errorId: 'err-offer-3',
+          linkLabel: 'TikTok Video Link'
+        },
+        'offer-4': {
+          code: 'LOYALTY-300-FREE',
+          platform: 'Instagram / Facebook / TikTok',
+          title: '3 Orders Loyalty Reward (300 PKR FREE)',
+          breakdown: '3 Orders in 7 Days on 1 WhatsApp Number • Free 300 PKR Service',
+          discountBadge: '100% FREE REWARD',
+          pricePKR: 0,
+          oldPKR: 300,
+          inputId: 'link-offer-4',
+          errorId: 'err-offer-4',
+          linkLabel: 'Reward Target Link / @Handle',
+          isLoyalty: true
+        }
+      };
+
+      // 2. CURRENCY FORMATTERS
+      function formatPrice(pkr, currency = currentCurrency) {
+        if (currency === 'USD') {
+          return `$${(pkr / USD_EXCHANGE_RATE).toFixed(2)} USD`;
+        }
+        return `${Number(pkr).toLocaleString('en-US')} PKR`;
+      }
+
+      function updateAllDisplayedPrices() {
+        document.querySelectorAll('[data-pkr]').forEach(el => {
+          const pkr = Number(el.dataset.pkr);
+          el.textContent = formatPrice(pkr, currentCurrency);
+        });
+        document.querySelectorAll('[data-save-pkr]').forEach(el => {
+          const savePkr = Number(el.dataset.savePkr);
+          el.textContent = savePkr === 300 && el.closest('.featured-loyalty')
+            ? `${formatPrice(savePkr, currentCurrency)} Free Credit`
+            : `Save ${formatPrice(savePkr, currentCurrency)}`;
+        });
+      }
+
+      const btnCurrPkr = document.getElementById('btn-curr-pkr');
+      const btnCurrUsd = document.getElementById('btn-curr-usd');
+
+      btnCurrPkr.addEventListener('click', () => {
+        currentCurrency = 'PKR';
+        btnCurrPkr.classList.add('active');
+        btnCurrUsd.classList.remove('active');
+        updateAllDisplayedPrices();
+      });
+
+      btnCurrUsd.addEventListener('click', () => {
+        currentCurrency = 'USD';
+        btnCurrUsd.classList.add('active');
+        btnCurrPkr.classList.remove('active');
+        updateAllDisplayedPrices();
+      });
+
+      // 3. PASTE CLIPBOARD BUTTONS
+      document.querySelectorAll('[data-paste-target]').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          const input = document.getElementById(btn.dataset.pasteTarget);
+          const err = btn.dataset.errorTarget ? document.getElementById(btn.dataset.errorTarget) : null;
+          if (!input) return;
+          try {
+            const text = await navigator.clipboard.readText();
+            if (text) {
+              input.value = text.trim();
+              if (input.value.length >= 3) {
+                input.classList.remove('is-invalid-custom');
+                if (err) err.classList.add('d-none');
+              }
+            }
+          } catch {
+            input.focus();
+          }
+        });
+      });
+
+      // Clear validation error while typing
+      Object.values(OFFERS).forEach(offer => {
+        const input = document.getElementById(offer.inputId);
+        const err = document.getElementById(offer.errorId);
+        if (input && err) {
+          input.addEventListener('input', () => {
+            if (input.value.trim().length >= 3) {
+              input.classList.remove('is-invalid-custom');
+              err.classList.add('d-none');
+            }
+          });
+        }
+      });
+
+      // 4. HIGH-DPI PNG RECEIPT GENERATOR
+      function roundRect(ctx, x, y, width, height, radius) {
+        ctx.beginPath();
+        ctx.moveTo(x + radius, y);
+        ctx.lineTo(x + width - radius, y);
+        ctx.quadraticCurveTo(x + width, y, x + width, y + radius);
+        ctx.lineTo(x + width, y + height - radius);
+        ctx.quadraticCurveTo(x + width, y + height, x + width - radius, y + height);
+        ctx.lineTo(x + radius, y + height);
+        ctx.quadraticCurveTo(x, y + height, x, y + height - radius);
+        ctx.lineTo(x, y + radius);
+        ctx.quadraticCurveTo(x, y, x + radius, y);
+        ctx.closePath();
+      }
+
+      function wrapText(ctx, text, maxWidth) {
+        const words = text.split(' ');
+        const lines = [];
+        let current = words[0] || '';
+        for (let i = 1; i < words.length; i++) {
+          const next = current + ' ' + words[i];
+          if (ctx.measureText(next).width <= maxWidth) {
+            current = next;
+          } else {
+            lines.push(current);
+            current = words[i];
+          }
+        }
+        lines.push(current);
+        return lines;
+      }
+
+      function breakLongString(ctx, str, maxWidth) {
+        if (ctx.measureText(str).width <= maxWidth) return [str];
+        const lines = [];
+        let current = '';
+        for (const ch of str) {
+          if (ctx.measureText(current + ch).width > maxWidth) {
+            lines.push(current);
+            current = ch;
+          } else {
+            current += ch;
+          }
+        }
+        if (current) lines.push(current);
+        return lines.slice(0, 2);
+      }
+
+      function buildOfferReceiptPNG(receiptData) {
+        const canvas = document.getElementById('offer-receipt-canvas');
+        const ctx = canvas.getContext('2d');
+        const W = canvas.width;
+        const H = canvas.height;
+
+        ctx.clearRect(0, 0, W, H);
+        ctx.fillStyle = '#F4F6F5';
+        ctx.fillRect(0, 0, W, H);
+
+        const pad = 44;
+        const cardW = W - pad * 2;
+        const cardH = H - pad * 2;
+
+        roundRect(ctx, pad, pad, cardW, cardH, 36);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fill();
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = '#E2E9E5';
+        ctx.stroke();
+
+        // Dark Forest Green Top Banner
+        ctx.save();
+        roundRect(ctx, pad, pad, cardW, 250, 36);
+        ctx.clip();
+        const grad = ctx.createLinearGradient(pad, pad, pad + cardW, pad + 250);
+        grad.addColorStop(0, '#051C12');
+        grad.addColorStop(1, '#093825');
+        ctx.fillStyle = grad;
+        ctx.fillRect(pad, pad, cardW, 250);
+
+        ctx.beginPath();
+        ctx.arc(pad + cardW - 40, pad + 30, 140, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(180, 241, 5, 0.09)';
+        ctx.fill();
+        ctx.restore();
+
+        ctx.fillStyle = '#B4F105';
+        ctx.font = '800 44px "Plus Jakarta Sans", Arial, sans-serif';
+        ctx.fillText('✱ REFAME', pad + 48, pad + 88);
+
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.8)';
+        ctx.font = '600 22px "Plus Jakarta Sans", Arial, sans-serif';
+        ctx.fillText('FAME ON DEMAND • SPECIAL OFFER SLIP', pad + 48, pad + 126);
+
+        // Discount Pill Badge
+        ctx.font = '800 23px "Plus Jakarta Sans", Arial, sans-serif';
+        const badgeW = ctx.measureText(receiptData.discountBadge).width + 44;
+        roundRect(ctx, pad + 48, pad + 158, badgeW, 52, 26);
+        ctx.fillStyle = '#B4F105';
+        ctx.fill();
+
+        ctx.fillStyle = '#051C12';
+        ctx.fillText(receiptData.discountBadge, pad + 70, pad + 192);
+
+        // Ref Code & Timestamp
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = '700 21px "Plus Jakarta Sans", Arial, sans-serif';
+        ctx.fillText(receiptData.refCode, pad + cardW - 48, pad + 176);
+
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.68)';
+        ctx.font = '500 18px "Plus Jakarta Sans", Arial, sans-serif';
+        ctx.fillText(receiptData.timestamp, pad + cardW - 48, pad + 204);
+        ctx.textAlign = 'left';
+
+        let y = pad + 305;
+        const innerX = pad + 48;
+        const innerW = cardW - 96;
+
+        function drawBox(label, lines) {
+          const boxH = lines.length > 1 ? 116 : 86;
+          roundRect(ctx, innerX, y, innerW, boxH, 18);
+          ctx.fillStyle = '#F8FAF9';
+          ctx.fill();
+          ctx.lineWidth = 1.5;
+          ctx.strokeStyle = '#E6ECE9';
+          ctx.stroke();
+
+          ctx.fillStyle = '#6C7E75';
+          ctx.font = '700 17px "Plus Jakarta Sans", Arial, sans-serif';
+          ctx.fillText(label.toUpperCase(), innerX + 24, y + 32);
+
+          ctx.fillStyle = '#0B130F';
+          ctx.font = '700 23px "Plus Jakarta Sans", Arial, sans-serif';
+          lines.forEach((line, i) => {
+            ctx.fillText(line, innerX + 24, y + 64 + i * 30);
+          });
+          y += boxH + 18;
+        }
+
+        drawBox('Platform & Offer Code', [`${receiptData.platform}  •  ${receiptData.offerCode}`]);
+
+        ctx.font = '700 23px "Plus Jakarta Sans", Arial, sans-serif';
+        drawBox('Selected Bundle Offer', wrapText(ctx, receiptData.title, innerW - 48).slice(0, 2));
+
+        ctx.font = '700 22px "Plus Jakarta Sans", Arial, sans-serif';
+        drawBox(receiptData.linkLabel, breakLongString(ctx, receiptData.link, innerW - 48));
+
+        drawBox('Offer Value & Savings', [
+          `Regular: ${receiptData.oldPriceDisplay}   •   You Save: ${receiptData.savingsDisplay}`
+        ]);
+
+        // Total Payable Highlight Box
+        y += 10;
+        roundRect(ctx, innerX, y, innerW, 136, 24);
+        ctx.fillStyle = '#051C12';
+        ctx.fill();
+
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.72)';
+        ctx.font = '700 18px "Plus Jakarta Sans", Arial, sans-serif';
+        ctx.fillText('OFFER PAYABLE AMOUNT', innerX + 28, y + 44);
+
+        ctx.fillStyle = '#B4F105';
+        ctx.font = '800 42px "Plus Jakarta Sans", Arial, sans-serif';
+        ctx.fillText(receiptData.finalPriceDisplay, innerX + 28, y + 98);
+
+        ctx.textAlign = 'right';
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.78)';
+        ctx.font = '600 20px "Plus Jakarta Sans", Arial, sans-serif';
+        ctx.fillText(receiptData.altPriceDisplay, innerX + innerW - 28, y + 92);
+        ctx.textAlign = 'left';
+
+        // Footer Note
+        const footerY = pad + cardH - 40;
+        ctx.strokeStyle = '#E6ECE9';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(innerX, footerY - 38);
+        ctx.lineTo(innerX + innerW, footerY - 38);
+        ctx.stroke();
+
+        ctx.fillStyle = '#6C7E75';
+        ctx.font = '600 18px "Plus Jakarta Sans", Arial, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('Attach this saved receipt image on WhatsApp to confirm your offer.', W / 2, footerY);
+        ctx.textAlign = 'left';
+
+        return canvas.toDataURL('image/png');
+      }
+
+      function saveImageFile(dataUrl, filename) {
+        const link = document.createElement('a');
+        link.href = dataUrl;
+        link.download = filename;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+      }
+
+      // 5. BUY NOW CLICK -> SAVE IMAGE RECEIPT -> REDIRECT TO WHATSAPP
+      const receiptModalEl = document.getElementById('offerReceiptModal');
+      const receiptModal = new bootstrap.Modal(receiptModalEl);
+      const previewImg = document.getElementById('offer-receipt-preview');
+      const manualWaBtn = document.getElementById('btn-manual-whatsapp');
+      const redownloadBtn = document.getElementById('btn-redownload-receipt');
+      const statusTextEl = document.getElementById('redirect-status-text');
+
+      receiptModalEl.addEventListener('hidden.bs.modal', () => {
+        clearTimeout(redirectTimer);
+      });
+
+      redownloadBtn.addEventListener('click', () => {
+        if (lastReceiptDataUrl) {
+          saveImageFile(lastReceiptDataUrl, lastReceiptFilename);
+        }
+      });
+
+      document.querySelectorAll('[data-offer-id]').forEach(btn => {
+        btn.addEventListener('click', function () {
+          const offer = OFFERS[this.dataset.offerId];
+          if (!offer) return;
+
+          const inputEl = document.getElementById(offer.inputId);
+          const errorEl = document.getElementById(offer.errorId);
+          const targetLink = (inputEl ? inputEl.value : '').trim();
+
+          if (targetLink.length < 3) {
+            if (inputEl) {
+              inputEl.classList.add('is-invalid-custom');
+              inputEl.focus();
+            }
+            if (errorEl) errorEl.classList.remove('d-none');
+            return;
+          }
+
+          let chosenPlatform = offer.platform;
+          if (offer.isLoyalty) {
+            const sel = document.getElementById('free-platform-select');
+            if (sel) chosenPlatform = `${sel.value} (3-Orders Loyalty Reward)`;
+          }
+
+          const altCurr = currentCurrency === 'PKR' ? 'USD' : 'PKR';
+          const refCode = 'REF-' + Math.floor(100000 + Math.random() * 900000);
+          const now = new Date();
+          const timestamp = now.toLocaleDateString('en-GB', {
+            day: '2-digit',
+            month: 'short',
+            year: 'numeric'
+          }) + ' • ' + now.toLocaleTimeString('en-US', {
+            hour: '2-digit',
+            minute: '2-digit'
+          });
+
+          const savingsPKR = offer.oldPKR - offer.pricePKR;
+          const finalPriceDisplay = offer.pricePKR === 0
+            ? '0 PKR (FREE)'
+            : formatPrice(offer.pricePKR, currentCurrency);
+
+          const receiptPayload = {
+            offerCode: offer.code,
+            platform: chosenPlatform,
+            title: offer.title,
+            discountBadge: offer.discountBadge,
+            refCode: refCode,
+            timestamp: timestamp,
+            linkLabel: offer.linkLabel,
+            link: targetLink,
+            oldPriceDisplay: formatPrice(offer.oldPKR, currentCurrency),
+            savingsDisplay: formatPrice(savingsPKR, currentCurrency),
+            finalPriceDisplay: finalPriceDisplay,
+            altPriceDisplay: offer.pricePKR === 0
+              ? '300 PKR Loyalty Credit'
+              : `≈ ${formatPrice(offer.pricePKR, altCurr)}`
+          };
+
+          // Step A: Generate & Immediately Save PNG Receipt
+          lastReceiptDataUrl = buildOfferReceiptPNG(receiptPayload);
+          lastReceiptFilename = `Refame-${offer.code}-${refCode}.png`;
+          saveImageFile(lastReceiptDataUrl, lastReceiptFilename);
+
+          // Step B: Prepare WhatsApp URL
+          const waLines = offer.isLoyalty
+            ? [
+                `*Claiming 300 PKR FREE Loyalty Reward — Refame*`,
+                `• *Free Platform:* ${chosenPlatform}`,
+                `• *Target Link/Handle:* ${targetLink}`,
+                `• *Ref Code:* ${refCode}`,
+                ``,
+                `_(I have completed 3 orders within 7 days on this WhatsApp number and am attaching my receipt image & payment screenshots below)_`
+              ]
+            : [
+                `*Special Bundle Order — Refame*`,
+                `• *Offer:* ${offer.title} (${offer.discountBadge})`,
+                `• *Platform:* ${chosenPlatform}`,
+                `• *${offer.linkLabel}:* ${targetLink}`,
+                `• *Offer Price:* ${finalPriceDisplay} (Original: ${receiptPayload.oldPriceDisplay})`,
+                `• *Ref Code:* ${refCode}`,
+                ``,
+                `_(My official receipt image has been saved and is attached below)_`
+              ];
+
+          const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waLines.join('\n'))}`;
+
+          // Step C: Show Preview Modal & Auto-Redirect to WhatsApp
+          previewImg.src = lastReceiptDataUrl;
+          manualWaBtn.href = waUrl;
+          statusTextEl.innerHTML = `<i class="bi bi-check-circle-fill"></i> Receipt Saved! Opening WhatsApp...`;
+          receiptModal.show();
+
+          clearTimeout(redirectTimer);
+          redirectTimer = setTimeout(() => {
+            statusTextEl.innerHTML = `<i class="bi bi-whatsapp"></i> Redirected to WhatsApp — attach your saved receipt!`;
+            window.location.href = waUrl;
+          }, 900);
+        });
+      });
+
+      // 6. LIVE SEARCH FILTER FOR OFFERS
+      const searchInput = document.getElementById('offer-search-input');
+      const clearSearchBtn = document.getElementById('clear-offer-search');
+      const searchIcon = document.getElementById('offer-search-icon');
+      const emptyStateEl = document.getElementById('offers-empty-state');
+      const resetFilterBtn = document.getElementById('btn-reset-offer-filter');
+
+      function filterOfferCards() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        searchIcon.className = q.length > 0 ? 'bi bi-x-lg' : 'bi bi-search';
+        let visibleCount = 0;
+
+        document.querySelectorAll('.offer-card-col').forEach(col => {
+          const keywords = (col.dataset.keywords || '').toLowerCase();
+          const hide = q.length > 0 && !keywords.includes(q);
+          col.classList.toggle('d-none', hide);
+          if (!hide) visibleCount++;
+        });
+
+        if (emptyStateEl) {
+          emptyStateEl.classList.toggle('d-none', visibleCount > 0);
+        }
+      }
+
+      searchInput.addEventListener('input', filterOfferCards);
+      clearSearchBtn.addEventListener('click', () => {
+        if (searchInput.value.length > 0) {
+          searchInput.value = '';
+          filterOfferCards();
+        } else {
+          searchInput.focus();
+        }
+      });
+
+      if (resetFilterBtn) {
+        resetFilterBtn.addEventListener('click', () => {
+          searchInput.value = '';
+          filterOfferCards();
+        });
+      }
+
+      // 7. SIDEBAR & FULLSCREEN CONTROLS
+      const sidebar = document.getElementById('sidebar');
+      const mobileToggleBtn = document.getElementById('sidebar-toggle');
+      const desktopToggleBtn = document.getElementById('desktop-sidebar-toggle');
+
+      const overlay = document.createElement('div');
+      overlay.className = 'sidebar-overlay';
+      document.body.appendChild(overlay);
+
+      if (mobileToggleBtn && sidebar) {
+        mobileToggleBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          sidebar.classList.toggle('show');
+          overlay.classList.toggle('show', sidebar.classList.contains('show'));
+        });
+        overlay.addEventListener('click', () => {
+          sidebar.classList.remove('show');
+          overlay.classList.remove('show');
+        });
+      }
+
+      document.querySelectorAll('.sidebar-menu-link').forEach(link => {
+        link.addEventListener('click', () => {
+          if (window.innerWidth <= 1200 && sidebar) {
+            sidebar.classList.remove('show');
+            overlay.classList.remove('show');
+          }
+        });
+      });
+
+      if (desktopToggleBtn) {
+        desktopToggleBtn.addEventListener('click', () => {
+          document.body.classList.toggle('sidebar-minimized');
+          const icon = desktopToggleBtn.querySelector('i');
+          if (icon) {
+            icon.className = document.body.classList.contains('sidebar-minimized')
+              ? 'bi bi-chevron-bar-right'
+              : 'bi bi-chevron-bar-left';
+          }
+        });
+      }
+
+      const fullscreenBtn = document.getElementById('btn-fullscreen');
+      if (fullscreenBtn) {
+        fullscreenBtn.addEventListener('click', () => {
+          if (!document.fullscreenElement) {
+            document.documentElement.requestFullscreen().catch(() => {});
+          } else {
+            document.exitFullscreen().catch(() => {});
+          }
+        });
+        document.addEventListener('fullscreenchange', () => {
+          const icon = fullscreenBtn.querySelector('i');
+          if (icon) {
+            icon.className = document.fullscreenElement ? 'bi bi-fullscreen-exit' : 'bi bi-arrows-fullscreen';
+          }
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>

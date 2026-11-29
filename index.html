@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Refame — Fame On Demand | Instant Social Media Growth in PKR &amp; USD</title>
+
+  <!-- Primary SEO Meta Tags -->
+  <meta name="title" content="Refame — Fame On Demand | Instant Social Media Growth in PKR & USD">
+  <meta name="description" content="Boost your Instagram, TikTok, YouTube, Facebook, X, Spotify, LinkedIn, Telegram & Snapchat presence with Refame. Transparent PKR & USD rates, instant PNG order receipts, and direct WhatsApp checkout.">
+  <meta name="keywords" content="Refame, Fame On Demand, SMM services Pakistan, buy Instagram followers PKR, TikTok views and likes, YouTube subscribers watch time, Facebook page growth, social media marketing panel, Atif Effects">
+  <meta name="author" content="Atif Effects">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#F4F6F5">
+  <link rel="canonical" href="https://refames.github.io/">
+  <meta property="og:url" content="https://refames.github.io/">
+
+  <!-- Open Graph / WhatsApp & Facebook Link Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Refame">
+  <meta property="og:title" content="Refame — Fame On Demand | Social Media Growth Store">
+  <meta property="og:description" content="Select your platform, configure followers, likes, views & watch time in PKR or USD, download your instant order receipt, and confirm directly on WhatsApp.">
+  <meta property="og:image" content="assets/images/favicon.ico">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Refame — Fame On Demand">
+  <meta name="twitter:description" content="Instant social media growth packages for Instagram, TikTok, YouTube, Facebook & more in PKR & USD.">
+  <meta name="twitter:image" content="assets/images/favicon.ico">
+
+  <!-- Favicon & Apple Touch Icon -->
+  <link rel="icon" href="assets/images/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/images/favicon.ico">
+
+  <!-- Local Third-Party Libraries -->
+  <link rel="stylesheet" href="assets/libs/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/libs/bootstrap-icons/bootstrap-icons.css">
+
+  <!-- Main Design System Stylesheet -->
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <!-- Dashboard Customizations (Charts, Sparkline, Offers & Loyalty Card) -->
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .sidebar-menu-divider {
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      margin: 0.65rem 0.85rem;
+      list-style: none;
+    }
+
+    /* =====================================================================
+       ANIMATED GREEN SPARKLINE (#income-sparkline)
+       ===================================================================== */
+    #income-sparkline {
+      position: relative;
+      width: 100%;
+      height: 54px;
+      cursor: crosshair;
+      user-select: none;
+    }
+
+    .rf-spark-svg {
+      width: 100%;
+      height: 54px;
+      display: block;
+      overflow: visible;
+    }
+
+    .rf-spark-line {
+      fill: none;
+      stroke: #22C55E;
+      stroke-width: 2.3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      animation: rfSparkDraw 2.6s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+    }
+
+    .rf-spark-area {
+      opacity: 0;
+      animation: rfSparkFade 1.8s ease 0.35s forwards;
+    }
+
+    @keyframes rfSparkDraw {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    @keyframes rfSparkFade {
+      to {
+        opacity: 1;
+      }
+    }
+
+    .rf-spark-dot {
+      position: absolute;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background-color: #22C55E;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.15s ease;
+    }
+
+    .rf-spark-tooltip {
+      position: absolute;
+      bottom: 62px;
+      transform: translateX(-50%);
+      background-color: var(--brand-forest-dark);
+      color: #FFFFFF;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.3rem 0.6rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      box-shadow: 0 6px 18px rgba(5, 28, 18, 0.22);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.15s ease;
+      z-index: 10;
+    }
+
+    /* =====================================================================
+       ANIMATED USER GROWTH BAR CHART (#revenue-chart)
+       ===================================================================== */
+    #revenue-chart {
+      position: relative;
+      width: 100%;
+      height: 220px;
+      padding-top: 8px;
+      display: flex;
+      flex-direction: column;
+      user-select: none;
+    }
+
+    .rf-bar-plot {
+      position: relative;
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      align-items: end;
+      gap: 0.35rem;
+      padding: 0 0.5rem;
+      border-bottom: 1px dashed #E9EFEF;
+    }
+
+    .rf-bar-gridlines {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+
+    .rf-bar-gridline {
+      width: 100%;
+      border-top: 1px dashed #E9EFEF;
+    }
+
+    .rf-bar-group {
+      position: relative;
+      height: 100%;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 4px;
+      cursor: pointer;
+      z-index: 2;
+      border-radius: 8px 8px 0 0;
+      transition: background-color 0.2s ease;
+    }
+
+    .rf-bar-group:hover {
+      background-color: rgba(11, 19, 15, 0.025);
+    }
+
+    .rf-bar {
+      width: 34%;
+      max-width: 22px;
+      min-width: 8px;
+      border-radius: 0;
+      transform-origin: bottom;
+      transform: scaleY(0);
+      animation: rfBarGrow 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation-delay: calc(var(--bar-i, 0) * 55ms);
+      transition: background-color 0.2s ease, filter 0.2s ease;
+    }
+
+    .rf-bar-primary {
+      background-color: var(--brand-forest-medium);
+    }
+
+    .rf-bar-group:hover .rf-bar-primary {
+      background-color: var(--brand-forest-dark);
+    }
+
+    .rf-bar-secondary {
+      background-color: var(--brand-lime);
+    }
+
+    .rf-bar-group:hover .rf-bar-secondary {
+      background-color: var(--brand-lime-hover);
+    }
+
+    @keyframes rfBarGrow {
+      to {
+        transform: scaleY(1);
+      }
+    }
+
+    .rf-bar-xaxis {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      gap: 0.35rem;
+      padding: 0.55rem 0.5rem 0 0.5rem;
+      text-align: center;
+    }
+
+    .rf-bar-xlabel {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted-green);
+    }
+
+    .rf-chart-tooltip {
+      position: absolute;
+      top: 6px;
+      transform: translateX(-50%);
+      background-color: #0B130F;
+      color: #FFFFFF;
+      border-radius: 10px;
+      padding: 0.55rem 0.75rem;
+      font-size: 0.74rem;
+      box-shadow: 0 10px 25px rgba(11, 19, 15, 0.22);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.15s ease, left 0.12s ease;
+      z-index: 15;
+      min-width: 158px;
+    }
+
+    .rf-chart-tooltip.show {
+      opacity: 1;
+    }
+
+    .rf-chart-tooltip-title {
+      font-weight: 800;
+      font-size: 0.76rem;
+      margin-bottom: 0.3rem;
+      padding-bottom: 0.25rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--brand-lime);
+    }
+
+    .rf-chart-tooltip-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+      margin-top: 0.2rem;
+      font-weight: 600;
+    }
+
+    /* =====================================================================
+       BUNDLE OFFERS & LOYALTY CARD STYLING
+       ===================================================================== */
+    .offer-item-link {
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.9rem 1rem;
+      background-color: var(--bs-body-bg);
+      border: 1px solid transparent;
+      border-radius: var(--radius-lg);
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      gap: 0.75rem;
+    }
+
+    .offer-item-link:hover {
+      background-color: #FFFFFF;
+      border-color: var(--brand-forest-medium);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+      color: inherit;
+    }
+
+    .offer-badge-off {
+      display: inline-block;
+      background-color: var(--brand-lime);
+      color: var(--brand-forest-dark);
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 0.16rem 0.5rem;
+      border-radius: 50rem;
+      text-transform: uppercase;
+      line-height: 1.2;
+      margin-bottom: 0.22rem;
+    }
+
+    .offer-price-stack {
+      text-align: right;
+      flex-shrink: 0;
+      margin-left: auto;
+    }
+
+    .offer-price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: flex-end;
+      gap: 0.42rem;
+      flex-wrap: wrap;
+    }
+
+    .offer-price-new {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--brand-forest-medium);
+    }
+
+    .offer-price-old {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--sys-red);
+      text-decoration: line-through;
+      opacity: 0.85;
+    }
+
+    .loyalty-badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background-color: var(--brand-forest-dark);
+      color: var(--brand-lime);
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.3rem 0.7rem;
+      border-radius: 50rem;
+      margin-bottom: 0.85rem;
+      width: fit-content;
+      z-index: 2;
+    }
+
+    .loyalty-rules-list {
+      list-style: none;
+      padding: 0;
+      margin: 0.65rem 0 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      z-index: 2;
+    }
+
+    .loyalty-rules-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.45rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--brand-forest-dark);
+      line-height: 1.35;
+    }
+
+    .loyalty-rules-list li i {
+      color: var(--brand-forest-medium);
+      font-size: 0.88rem;
+      margin-top: 1px;
+      flex-shrink: 0;
+    }
+
+    .promo-banner-card .promo-title,
+    .promo-banner-card .promo-desc {
+      max-width: 100%;
+    }
+
+    .btn-promo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      text-decoration: none;
+    }
+
+    @media (max-width: 576px) {
+      .offer-item-link {
+        padding: 0.8rem 0.85rem;
+      }
+
+      .transaction-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 1.05rem;
+        margin-right: 0.55rem;
+      }
+
+      .transaction-name {
+        white-space: normal;
+        line-height: 1.3;
+      }
+    }
+  </style>
+
+  <!-- Structured Data (JSON-LD for Google Search) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Refame — Fame On Demand",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "All",
+    "description": "Self-serve social media growth storefront offering Instagram, TikTok, YouTube, Facebook, X, Spotify, LinkedIn, Telegram, and Snapchat packages in PKR and USD with instant receipt generation.",
+    "creator": {
+      "@type": "Organization",
+      "name": "Atif Effects"
+    },
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "PKR",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+
+  
+  </script>
+</head>
+
+<body>
+
+  <!-- ==========================================
+       START: Sidebar Component
+       ========================================== -->
+  <aside class="sidebar-wrapper" id="sidebar">
+    <!-- Brand Logo / Identity -->
+    <a href="index.html" class="sidebar-brand">
+      <i class="bi bi-asterisk"></i>
+      <span>Refame</span>
+    </a>
+
+    <!-- Navigation Menu -->
+    <div class="flex-grow-1 overflow-y-auto">
+      <!-- Group: Menu -->
+      <div class="sidebar-menu-section">
+        <div class="sidebar-menu-title">Menu</div>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="index.html" class="sidebar-menu-link active" id="menu-overview" title="Home">
+              <i class="bi bi-grid-fill"></i>
+              <span>Home</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Group: Platforms -->
+      <div class="sidebar-menu-section">
+        <div class="sidebar-menu-title">Platforms</div>
+        <ul class="sidebar-menu-list" id="platform-sidebar-menu">
+          <!-- Primary Platforms -->
+          <li class="sidebar-menu-item">
+            <a href="platforms/ig.html" class="sidebar-menu-link" id="menu-instagram" title="Instagram">
+              <i class="bi bi-instagram"></i>
+              <span>Instagram</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/fb.html" class="sidebar-menu-link" id="menu-facebook" title="Facebook">
+              <i class="bi bi-facebook"></i>
+              <span>Facebook</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/snapchat.html" class="sidebar-menu-link" id="menu-snapchat" title="Snapchat">
+              <i class="bi bi-snapchat"></i>
+              <span>Snapchat</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/yt.html" class="sidebar-menu-link" id="menu-youtube" title="YouTube">
+              <i class="bi bi-youtube"></i>
+              <span>YouTube</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/tiktok.html" class="sidebar-menu-link" id="menu-tiktok" title="TikTok">
+              <i class="bi bi-tiktok"></i>
+              <span>TikTok</span>
+            </a>
+          </li>
+
+          <!-- Divider Line 1 -->
+          <li class="sidebar-menu-divider" role="separator"></li>
+
+          <!-- Secondary Platforms -->
+          <li class="sidebar-menu-item">
+            <a href="platforms/twitter.html" class="sidebar-menu-link" id="menu-twitter" title="Twitter">
+              <i class="bi bi-twitter-x"></i>
+              <span>Twitter</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/spotify.html" class="sidebar-menu-link" id="menu-spotify" title="Spotify">
+              <i class="bi bi-spotify"></i>
+              <span>Spotify</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/linkedin.html" class="sidebar-menu-link" id="menu-linkedin" title="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/telegram.html" class="sidebar-menu-link" id="menu-telegram" title="Telegram">
+              <i class="bi bi-telegram"></i>
+              <span>Telegram</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="platforms/web-traffic.html" class="sidebar-menu-link" id="menu-web-traffic" data-nav-platform="web-traffic" title="Web Traffic">
+              <i class="bi bi-globe2"></i>
+              <span>Web Traffic</span>
+            </a>
+          </li>
+
+          <!-- Divider Line 2 -->
+          <li class="sidebar-menu-divider" role="separator"></li>
+
+          <!-- Others Group -->
+          <li class="sidebar-menu-item">
+            <a href="platforms/other.html" class="sidebar-menu-link" id="menu-others" title="Others">
+              <i class="bi bi-grid-3x3-gap-fill"></i>
+              <span>Others</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Group: More -->
+      <div class="sidebar-menu-section">
+        <div class="sidebar-menu-title">More</div>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="offer.html" class="sidebar-menu-link" id="menu-offers" title="Special Offers">
+              <i class="bi bi-gift-fill"></i>
+              <span>Special Offers</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="rates.html" class="sidebar-menu-link" id="menu-basictables" title="Rate List">
+              <i class="bi bi-table"></i>
+              <span>Rate List</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+  <!-- ==========================================
+       END: Sidebar Component
+       ========================================== -->
+
+
+  <!-- ==========================================
+       START: Main Content Area
+       ========================================== -->
+  <div class="main-wrapper">
+
+    <!-- START: Top Navbar Component -->
+    <header class="navbar-custom">
+      <div class="navbar-left">
+        <!-- Desktop sidebar toggle (visible on large screens only) -->
+        <button class="btn-desktop-toggle d-none d-xl-flex align-items-center justify-content-center me-2"
+          id="desktop-sidebar-toggle" aria-label="Minimize Sidebar">
+          <i class="bi bi-chevron-bar-left"></i>
+        </button>
+        <!-- Mobile sidebar toggle -->
+        <button class="sidebar-toggle-btn me-1" id="sidebar-toggle" aria-label="Toggle Navigation">
+          <i class="bi bi-list"></i>
+        </button>
+
+        <!-- Quick Order / Platform Switcher Dropdown -->
+        <div class="dropdown">
+          <button class="btn-quick-action dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"
+            id="order-now-dropdown">
+            <i class="bi bi-plus-lg"></i>
+            <span>Order Now</span>
+            <i class="bi bi-chevron-down ms-1" style="font-size: 0.7rem;"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-quick-action" aria-labelledby="order-now-dropdown">
+            <li class="dropdown-header">Choose Platform</li>
+            <li><a class="dropdown-item" href="platforms/ig.html"><i class="bi bi-instagram"></i> Instagram</a></li>
+            <li><a class="dropdown-item" href="platforms/fb.html"><i class="bi bi-facebook"></i> Facebook</a></li>
+            <li><a class="dropdown-item" href="platforms/snapchat.html"><i class="bi bi-snapchat"></i> Snapchat</a></li>
+            <li><a class="dropdown-item" href="platforms/yt.html"><i class="bi bi-youtube"></i> YouTube</a></li>
+            <li><a class="dropdown-item" href="platforms/tiktok.html"><i class="bi bi-tiktok"></i> TikTok</a></li>
+            <li><a class="dropdown-item" href="platforms/twitter.html"><i class="bi bi-twitter-x"></i> Twitter</a></li>
+            <li><a class="dropdown-item" href="platforms/spotify.html"><i class="bi bi-spotify"></i> Spotify</a></li>
+            <li><a class="dropdown-item" href="platforms/linkedin.html"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
+            <li><a class="dropdown-item" href="platforms/telegram.html"><i class="bi bi-telegram"></i> Telegram</a></li>
+            <li><a class="dropdown-item" href="platforms/web-traffic.html"><i class="bi bi-globe2"></i> Web Traffic</a></li>
+            <li><a class="dropdown-item" href="platforms/other.html"><i class="bi bi-grid-3x3-gap-fill"></i> Others</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="offer.html"><i class="bi bi-gift-fill"></i> Special Offers</a></li>
+            <li><a class="dropdown-item" href="rates.html"><i class="bi bi-table"></i> Rate List</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Mid navbar: search pill -->
+      <div class="navbar-search-wrapper">
+        <input type="text" class="navbar-search-input" placeholder="Search Instagram, TikTok, Facebook, Offers..." id="main-search" autocomplete="off">
+        <button class="navbar-search-btn" type="button" id="main-search-btn" aria-label="Search">
+          <i class="bi bi-search"></i>
+        </button>
+      </div>
+
+      <!-- Right actions -->
+      <div class="navbar-actions">
+        <!-- Fullscreen Toggle -->
+        <button class="navbar-action-btn" type="button" aria-label="Toggle Fullscreen" id="btn-fullscreen" title="Fullscreen">
+          <i class="bi bi-arrows-fullscreen"></i>
+        </button>
+
+        <!-- Offers & Updates Bell -->
+        <div class="dropdown">
+          <button class="navbar-action-btn dropdown-toggle" type="button" data-bs-toggle="dropdown"
+            aria-expanded="false" id="btn-notifications" data-bs-auto-close="outside" aria-label="Offers & Updates">
+            <i class="bi bi-bell"></i>
+            <span class="navbar-action-badge"></span>
+          </button>
+          <div class="dropdown-menu dropdown-menu-end dropdown-menu-notification p-0"
+            aria-labelledby="btn-notifications">
+            <div class="notification-header">
+              <h6 class="notification-title">Live Deals &amp; Rewards</h6>
+              <a href="offer.html" class="btn-clear-all text-decoration-none">View All</a>
+            </div>
+            <div class="notification-list">
+              <a href="offer.html" class="notification-item">
+                <div class="notification-icon bg-success text-white">
+                  <i class="bi bi-gift-fill"></i>
+                </div>
+                <div class="notification-content">
+                  <p class="notification-text"><strong>300 PKR Free Reward:</strong> Place 3 orders in 7 days on 1 WhatsApp number!</p>
+                  <span class="notification-time">Active Loyalty Offer</span>
+                </div>
+                <span class="notification-unread-dot"></span>
+              </a>
+              <a href="offer.html" class="notification-item">
+                <div class="notification-icon bg-dark text-lime">
+                  <i class="bi bi-instagram"></i>
+                </div>
+                <div class="notification-content">
+                  <p class="notification-text"><strong>80% OFF:</strong> 10K Insta Reel Views + 5K Shares in 340 PKR</p>
+                  <span class="notification-time">Limited Bundle</span>
+                </div>
+                <span class="notification-unread-dot"></span>
+              </a>
+              <a href="platforms/other.html" class="notification-item">
+                <div class="notification-icon bg-warning text-dark">
+                  <i class="bi bi-grid-3x3-gap-fill"></i>
+                </div>
+                <div class="notification-content">
+                  <p class="notification-text"><strong>New Services:</strong> Google Maps, WhatsApp, Discord &amp; Kick live now</p>
+                  <span class="notification-time">Updated Catalog</span>
+                </div>
+              </a>
+            </div>
+            <a href="offer.html" class="notification-footer">Open Special Offers Page</a>
+          </div>
+        </div>
+
+        <!-- Store Quick Menu -->
+        <div class="dropdown ms-1">
+          <button class="navbar-profile-btn dropdown-toggle" type="button" data-bs-toggle="dropdown"
+            aria-expanded="false" id="profile-dropdown">
+            <div class="d-flex align-items-center justify-content-center rounded-3 flex-shrink-0"
+              style="width: 38px; height: 38px; background-color: var(--brand-forest-dark); color: var(--brand-lime); font-weight: 800;">
+              <i class="bi bi-asterisk"></i>
+            </div>
+            <span class="navbar-profile-name d-none d-md-inline">Refame Desk</span>
+            <i class="bi bi-chevron-down navbar-profile-caret"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end dropdown-menu-profile" aria-labelledby="profile-dropdown">
+            <li class="dropdown-header">Fame On Demand</li>
+            <li><a class="dropdown-item" href="offer.html"><i class="bi bi-gift"></i> Special Offers</a></li>
+            <li><a class="dropdown-item" href="platforms/ig.html"><i class="bi bi-instagram"></i> Instagram Store</a></li>
+            <li><a class="dropdown-item" href="platforms/tiktok.html"><i class="bi bi-tiktok"></i> TikTok Store</a></li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+            <li><a class="dropdown-item" href="rates.html"><i class="bi bi-table"></i> Full Rate List</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <!-- END: Top Navbar Component -->
+
+    <!-- START: Dashboard Header Banner -->
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Hi, There</h1>
+        <p class="page-subtitle">Grow your social presence with instant PKR &amp; USD packages and verified delivery.</p>
+      </div>
+    </div>
+    <!-- END: Dashboard Header Banner -->
+
+    <!-- START: Main Layout Grid -->
+    <div class="row g-4">
+
+      <!-- TOP AREA: Quick Info Stat Cards Row -->
+      <div class="col-12">
+        <div class="row g-4">
+          <!-- Stat Card 1: Dark Green Customer Milestone Banner -->
+          <div class="col-md-6">
+            <div class="card alert-green-card">
+              <div class="position-relative z-index-2">
+                <span class="alert-green-badge">Live Community</span>
+                <div class="alert-green-date">Trusted Across Pakistan &amp; Worldwide</div>
+                <div class="alert-green-text">2,450+ Happy Customers boosted their creators &amp; brand pages this month</div>
+              </div>
+              <a href="offer.html" class="alert-green-link z-index-2" id="alert-link-statistics">
+                <span>Explore Bundle Offers</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+
+              <!-- Inline SVG geometric decoration -->
+              <svg class="alert-green-bg-shape" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <g transform="translate(50,50)">
+                  <rect x="-6" y="-45" width="12" height="90" rx="6" ry="6" fill="#B4F105" />
+                  <rect x="-6" y="-45" width="12" height="90" rx="6" ry="6" fill="#B4F105" transform="rotate(60)" />
+                  <rect x="-6" y="-45" width="12" height="90" rx="6" ry="6" fill="#B4F105" transform="rotate(120)" />
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Stat Card 2: Green Sparkline Card (Completed Orders / Active Customers) -->
+          <div class="col-md-6">
+            <div class="card card-stat d-flex flex-column justify-content-between">
+              <div>
+                <div class="card-header">
+                  <span class="stat-label">Verified Customer Orders</span>
+                  <div class="dropdown">
+                    <button class="card-more-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false"
+                      aria-label="More Options" id="btn-more-income">
+                      <i class="bi bi-three-dots"></i>
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end dropdown-menu-custom">
+                      <li><a class="dropdown-item" href="offer.html"><i class="bi bi-gift"></i> Claim 300 PKR Offer</a></li>
+                      <li><a class="dropdown-item" href="platforms/ig.html"><i class="bi bi-bag-check"></i> Place New Order</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="stat-value">4,920+ Orders</div>
+                <div class="trend-badge trend-up">
+                  <i class="bi bi-arrow-up-right"></i>
+                  <span>+38% new creators joined this month</span>
+                </div>
+              </div>
+              <div class="sparkline-container sparkline-card-footer">
+                <div id="income-sparkline"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- END: TOP AREA -->
+
+      <!-- LEFT AREA: User Growth Bar Chart, Hot Bundle Offers & Platform Demand -->
+      <div class="col-xl-9 col-lg-8">
+        <div class="row g-4">
+
+          <!-- Column 1 (12 Cols): User Growth Bar Chart -->
+          <div class="col-12">
+            <div class="card mb-0">
+              <div class="card-header mb-2">
+                <h2 class="card-title">User Growth</h2>
+                <!-- Custom Static Legends -->
+                <div class="d-flex gap-3 align-items-center">
+                  <div class="chart-legend-item">
+                    <span class="legend-dot bg-forest-medium"></span>
+                    <span class="chart-legend-label">New Customers</span>
+                  </div>
+                  <div class="chart-legend-item">
+                    <span class="legend-dot bg-lime-accent"></span>
+                    <span class="chart-legend-label">Repeat Buyers</span>
+                  </div>
+                </div>
+              </div>
+              <div class="d-flex align-items-baseline gap-2 mb-3 flex-wrap">
+                <span class="stat-value-amount">2,450+ Active Users</span>
+                <span class="trend-badge trend-up fs-xs">+42% community growth from last month</span>
+              </div>
+              <div id="revenue-chart"></div>
+            </div>
+          </div>
+
+          <!-- Column 2 (7 Cols): 4 Hot Bundle Offers -->
+          <div class="col-md-7 d-flex flex-column" id="offers-section">
+            <div class="card h-100 flex-grow-1 mb-0">
+              <div class="card-header">
+                <div class="d-flex align-items-center gap-2">
+                  <h2 class="card-title">Hot Bundle Offers</h2>
+                  <span class="badge-table success">Limited Deals</span>
+                </div>
+                <a href="offer.html" class="fs-xs fw-bold text-decoration-none d-inline-flex align-items-center gap-1"
+                  style="color: var(--brand-forest-medium);">
+                  <span>All Offers</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+
+              <!-- 4 Offers List (Routes to offer.html) -->
+              <div class="transaction-list">
+
+                <!-- Offer 1: Instagram (80% OFF) -->
+                <a href="offer.html" class="offer-item-link">
+                  <div class="transaction-icon bg-forest-light text-lime">
+                    <i class="bi bi-instagram"></i>
+                  </div>
+                  <div class="transaction-info">
+                    <div class="transaction-name">10K Insta Reel Views + 5K Shares</div>
+                    <div class="transaction-date">Instagram Viral Pack • Instant Start</div>
+                  </div>
+                  <div class="offer-price-stack">
+                    <span class="offer-badge-off">80% OFF</span>
+                    <div class="offer-price-row">
+                      <span class="offer-price-new">340 PKR</span>
+                      <span class="offer-price-old">1,680</span>
+                    </div>
+                  </div>
+                </a>
+
+                <!-- Offer 2: Facebook (26% OFF) -->
+                <a href="offer.html" class="offer-item-link">
+                  <div class="transaction-icon bg-forest-light text-lime">
+                    <i class="bi bi-facebook"></i>
+                  </div>
+                  <div class="transaction-info">
+                    <div class="transaction-name">1K Facebook Followers + 60K Mins Watch Time</div>
+                    <div class="transaction-date">Monetization Ready Combo • High Retention</div>
+                  </div>
+                  <div class="offer-price-stack">
+                    <span class="offer-badge-off">26% OFF</span>
+                    <div class="offer-price-row">
+                      <span class="offer-price-new">680 PKR</span>
+                      <span class="offer-price-old">920</span>
+                    </div>
+                  </div>
+                </a>
+
+                <!-- Offer 3: TikTok (20% OFF) -->
+                <a href="offer.html" class="offer-item-link">
+                  <div class="transaction-icon bg-forest-light text-lime">
+                    <i class="bi bi-tiktok"></i>
+                  </div>
+                  <div class="transaction-info">
+                    <div class="transaction-name">1K TikTok Views + 1K TikTok Likes</div>
+                    <div class="transaction-date">ForYou Boost Combo • Fast Delivery</div>
+                  </div>
+                  <div class="offer-price-stack">
+                    <span class="offer-badge-off">20% OFF</span>
+                    <div class="offer-price-row">
+                      <span class="offer-price-new">480 PKR</span>
+                      <span class="offer-price-old">600</span>
+                    </div>
+                  </div>
+                </a>
+
+                <!-- Offer 4: Loyalty Free Credit Offer -->
+                <a href="offer.html" class="offer-item-link">
+                  <div class="transaction-icon bg-forest-light text-lime">
+                    <i class="bi bi-gift-fill"></i>
+                  </div>
+                  <div class="transaction-info">
+                    <div class="transaction-name">3 Orders Loyalty Reward (IG / FB / TikTok)</div>
+                    <div class="transaction-date">3 Orders in 7 Days on 1 WhatsApp Number</div>
+                  </div>
+                  <div class="offer-price-stack">
+                    <span class="offer-badge-off">100% FREE</span>
+                    <div class="offer-price-row">
+                      <span class="offer-price-new">0 PKR</span>
+                      <span class="offer-price-old">300</span>
+                    </div>
+                  </div>
+                </a>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 3 (5 Cols): Platform Demand Overview -->
+          <div class="col-md-5 d-flex flex-column">
+            <div class="card h-100 flex-grow-1 mb-0">
+              <div class="card-header">
+                <h2 class="card-title">Platform Demand</h2>
+                <div class="dropdown">
+                  <button class="card-more-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false"
+                    aria-label="More Options" id="btn-more-products">
+                    <i class="bi bi-three-dots"></i>
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end dropdown-menu-custom">
+                    <li><a class="dropdown-item" href="platforms/ig.html"><i class="bi bi-instagram"></i> Instagram</a></li>
+                    <li><a class="dropdown-item" href="platforms/tiktok.html"><i class="bi bi-tiktok"></i> TikTok</a></li>
+                    <li><a class="dropdown-item" href="offer.html"><i class="bi bi-gift"></i> Special Offers</a></li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="progress-container">
+                <div class="progress-label-row">
+                  <span class="progress-label">Instagram Reels &amp; Followers</span>
+                  <span class="progress-value">1,840</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="Instagram Demand" aria-valuenow="85"
+                  aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar bg-lime-accent w-85"></div>
+                </div>
+              </div>
+
+              <div class="progress-container">
+                <div class="progress-label-row">
+                  <span class="progress-label">TikTok Views &amp; Likes</span>
+                  <span class="progress-value">1,490</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="TikTok Demand" aria-valuenow="75"
+                  aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar bg-lime-accent w-75"></div>
+                </div>
+              </div>
+
+              <div class="progress-container">
+                <div class="progress-label-row">
+                  <span class="progress-label">Facebook Watch Time</span>
+                  <span class="progress-value">920</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="Facebook Demand" aria-valuenow="65"
+                  aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar bg-lime-accent opacity-50 w-65"></div>
+                </div>
+              </div>
+
+              <div class="progress-container">
+                <div class="progress-label-row">
+                  <span class="progress-label">Telegram, X &amp; Snapchat</span>
+                  <span class="progress-value">410</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="Other Platforms Demand" aria-valuenow="45"
+                  aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar bg-lime-accent opacity-50 w-45"></div>
+                </div>
+              </div>
+
+              <div class="progress-container mb-0">
+                <div class="progress-label-row">
+                  <span class="progress-label">Repeat Customer Rate</span>
+                  <span class="progress-value">78%</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="Repeat Customer Rate" aria-valuenow="78"
+                  aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar bg-lime-accent w-75"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <!-- END: LEFT AREA -->
+
+      <!-- RIGHT AREA: 3-Orders Loyalty Reward Card -->
+      <div class="col-xl-3 col-lg-4">
+        <div class="right-panel-wrapper">
+
+          <!-- 3-Orders Loyalty Free Reward Card -> Routes to offer.html -->
+          <div class="promo-banner-card mb-0">
+            <!-- Inline SVG geometric decoration -->
+            <svg class="promo-banner-bg-shape" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g transform="translate(50,50)">
+                <rect x="-6" y="-45" width="12" height="90" rx="6" ry="6" fill="#B4F105" />
+                <rect x="-6" y="-45" width="12" height="90" rx="6" ry="6" fill="#B4F105" transform="rotate(60)" />
+                <rect x="-6" y="-45" width="12" height="90" rx="6" ry="6" fill="#B4F105" transform="rotate(120)" />
+              </g>
+            </svg>
+
+            <span class="loyalty-badge-pill">
+              <i class="bi bi-gift-fill"></i> 300 PKR Free Reward
+            </span>
+
+            <h3 class="promo-title">Complete 3 Orders &amp; Get 300 PKR Free!</h3>
+            <p class="promo-desc mb-1">
+              Order any service worth <strong>300 PKR FREE</strong> on <strong>Instagram, Facebook, or TikTok</strong>.
+            </p>
+
+            <ul class="loyalty-rules-list">
+              <li>
+                <i class="bi bi-check-circle-fill"></i>
+                <span>Complete <strong>3 orders within 7 days</strong> from the <strong>same WhatsApp number</strong>.</span>
+              </li>
+              <li>
+                <i class="bi bi-whatsapp"></i>
+                <span>Keep your <strong>payment screenshots &amp; WhatsApp chat</strong> for instant verification.</span>
+              </li>
+            </ul>
+
+            <a href="offer.html" class="btn-promo" id="btn-promo-action">
+              <span>Claim Offer Now</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+      <!-- END: RIGHT AREA -->
+
+    </div>
+    <!-- END: Main Layout Grid -->
+
+    <!-- START: Footer Component -->
+    <footer class="footer-custom mt-4">
+      <div class="footer-left">
+        <span class="footer-logo">
+          <i class="bi bi-asterisk"></i> Refame
+        </span>
+        <span class="footer-separator">|</span>
+        <span class="footer-copy">&copy; 2026 <strong>Refame</strong> — Fame On Demand by <strong>Atif Effects</strong></span>
+      </div>
+      <div class="footer-right">
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="offer.html" class="footer-link">Special Offers</a></li>
+          <li><a href="platforms/ig.html" class="footer-link">Instagram</a></li>
+          <li><a href="rates.html" class="footer-link">Rate List <span class="status-dot"></span></a></li>
+        </ul>
+      </div>
+    </footer>
+    <!-- END: Footer Component -->
+
+  </div>
+  <!-- ==========================================
+       END: Main Content Area
+       ========================================== -->
+
+  <!-- Bootstrap JS -->
+  <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Self-Contained Animated Charts, Sidebar & Search Engine -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+// -----------------------------------------------------------------
+      // 1. Animated Green Sparkline (#income-sparkline)
+      // -----------------------------------------------------------------
+      const sparkEl = document.getElementById('income-sparkline');
+      if (sparkEl) {
+        const sparkData = [45, 51, 46, 58, 50, 62, 55, 72, 65, 79, 70, 85];
+        const H = 54;
+        const minVal = 40;
+        const maxVal = 90;
+        let hasAnimated = false;
+        let currentPts = [];
+        let currentW = 600;
+
+        function buildSmoothPath(points) {
+          if (points.length < 2) return '';
+          let d = `M ${points[0].x.toFixed(1)} ${points[0].y.toFixed(1)}`;
+          for (let i = 0; i < points.length - 1; i++) {
+            const p0 = points[i === 0 ? 0 : i - 1];
+            const p1 = points[i];
+            const p2 = points[i + 1];
+            const p3 = points[i + 2 < points.length ? i + 2 : i + 1];
+
+            const cp1x = p1.x + (p2.x - p0.x) / 6;
+            const cp1y = p1.y + (p2.y - p0.y) / 6;
+            const cp2x = p2.x - (p3.x - p1.x) / 6;
+            const cp2y = p2.y - (p3.y - p1.y) / 6;
+
+            d += ` C ${cp1x.toFixed(1)} ${cp1y.toFixed(1)}, ${cp2x.toFixed(1)} ${cp2y.toFixed(1)}, ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`;
+          }
+          return d;
+        }
+
+        function renderSparkline() {
+          const W = Math.max(240, Math.round(sparkEl.clientWidth || 600));
+          currentW = W;
+          const padX = 2;
+
+          currentPts = sparkData.map((val, i) => ({
+            x: padX + (i / (sparkData.length - 1)) * (W - padX * 2),
+            y: (H - 6) - ((val - minVal) / (maxVal - minVal)) * (H - 14),
+            val: val
+          }));
+
+          const linePath = buildSmoothPath(currentPts);
+          const areaPath = `${linePath} L ${W} ${H} L 0 ${H} Z`;
+
+          sparkEl.innerHTML = `
+            <svg class="rf-spark-svg" viewBox="0 0 ${W} ${H}" aria-hidden="true">
+              <defs>
+                <linearGradient id="rfSparkGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#22C55E" stop-opacity="0.18" />
+                  <stop offset="100%" stop-color="#22C55E" stop-opacity="0.01" />
+                </linearGradient>
+              </defs>
+              <path class="rf-spark-area" d="${areaPath}" fill="url(#rfSparkGrad)" ${hasAnimated ? 'style="animation:none;opacity:1;"' : ''}></path>
+              <path class="rf-spark-line" id="rf-spark-path" d="${linePath}"></path>
+            </svg>
+            <div class="rf-spark-dot" id="rf-spark-dot"></div>
+            <div class="rf-spark-tooltip" id="rf-spark-tooltip"></div>
+          `;
+
+          const pathEl = document.getElementById('rf-spark-path');
+          if (pathEl) {
+            if (!hasAnimated) {
+              const totalLen = Math.ceil(pathEl.getTotalLength()) + 4;
+              pathEl.style.strokeDasharray = `${totalLen}`;
+              pathEl.style.strokeDashoffset = `${totalLen}`;
+              pathEl.addEventListener('animationend', () => {
+                hasAnimated = true;
+                pathEl.style.strokeDasharray = 'none';
+                pathEl.style.strokeDashoffset = '0';
+              }, { once: true });
+            } else {
+              pathEl.style.animation = 'none';
+              pathEl.style.strokeDasharray = 'none';
+              pathEl.style.strokeDashoffset = '0';
+            }
+          }
+        }
+
+        renderSparkline();
+
+        if (typeof ResizeObserver !== 'undefined') {
+          let resizeTimer;
+          const ro = new ResizeObserver(() => {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(renderSparkline, 80);
+          });
+          ro.observe(sparkEl);
+        }
+
+        function handleSparkMove(clientX) {
+          const dot = document.getElementById('rf-spark-dot');
+          const tip = document.getElementById('rf-spark-tooltip');
+          if (!dot || !tip || !currentPts.length) return;
+
+          const rect = sparkEl.getBoundingClientRect();
+          const relX = Math.max(0, Math.min(rect.width, clientX - rect.left));
+          const ratio = relX / rect.width;
+          const idx = Math.round(ratio * (currentPts.length - 1));
+          const p = currentPts[idx];
+
+          const leftPct = (p.x / currentW) * 100;
+          const topPx = (p.y / H) * rect.height;
+
+          dot.style.left = `${leftPct}%`;
+          dot.style.top = `${topPx}px`;
+          dot.style.opacity = '1';
+
+          const clampedLeft = Math.max(12, Math.min(88, leftPct));
+          tip.style.left = `${clampedLeft}%`;
+          tip.textContent = `${p.val}0+ Orders`;
+          tip.style.opacity = '1';
+        }
+
+        sparkEl.addEventListener('mousemove', (e) => handleSparkMove(e.clientX));
+        sparkEl.addEventListener('touchmove', (e) => {
+          if (e.touches[0]) handleSparkMove(e.touches[0].clientX);
+        }, { passive: true });
+        sparkEl.addEventListener('mouseleave', () => {
+          const dot = document.getElementById('rf-spark-dot');
+          const tip = document.getElementById('rf-spark-tooltip');
+          if (dot) dot.style.opacity = '0';
+          if (tip) tip.style.opacity = '0';
+        });
+        sparkEl.addEventListener('touchend', () => {
+          const dot = document.getElementById('rf-spark-dot');
+          const tip = document.getElementById('rf-spark-tooltip');
+          if (dot) dot.style.opacity = '0';
+          if (tip) tip.style.opacity = '0';
+        });
+      }
+
+      // -----------------------------------------------------------------
+      // 2. Animated User Growth Bar Chart (#revenue-chart)
+      // -----------------------------------------------------------------
+      const revenueChartEl = document.getElementById('revenue-chart');
+      if (revenueChartEl) {
+        const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug'];
+        const newCustomers = [140, 195, 175, 260, 230, 310, 290, 385];
+        const repeatBuyers = [65, 95, 90, 145, 125, 175, 165, 220];
+        const maxChartVal = 420;
+
+        const barGroupsHtml = months.map((month, idx) => {
+          const h1 = ((newCustomers[idx] / maxChartVal) * 100).toFixed(1);
+          const h2 = ((repeatBuyers[idx] / maxChartVal) * 100).toFixed(1);
+          return `
+            <div class="rf-bar-group" data-month-idx="${idx}" style="--bar-i: ${idx};">
+              <div class="rf-bar rf-bar-primary" style="height: ${h1}%;"></div>
+              <div class="rf-bar rf-bar-secondary" style="height: ${h2}%;"></div>
+            </div>`;
+        }).join('');
+
+        const xLabelsHtml = months.map(m => `<span class="rf-bar-xlabel">${m}</span>`).join('');
+
+        revenueChartEl.innerHTML = `
+          <div class="rf-chart-tooltip" id="rf-bar-tooltip"></div>
+          <div class="rf-bar-plot" id="rf-bar-plot">
+            <div class="rf-bar-gridlines">
+              <div class="rf-bar-gridline"></div>
+              <div class="rf-bar-gridline"></div>
+              <div class="rf-bar-gridline"></div>
+              <div class="rf-bar-gridline"></div>
+            </div>
+            ${barGroupsHtml}
+          </div>
+          <div class="rf-bar-xaxis">${xLabelsHtml}</div>
+        `;
+
+        const barPlot = document.getElementById('rf-bar-plot');
+        const barTooltip = document.getElementById('rf-bar-tooltip');
+
+        barPlot.addEventListener('mouseover', (e) => {
+          const group = e.target.closest('.rf-bar-group');
+          if (!group) return;
+          const idx = Number(group.dataset.monthIdx);
+          const groupRect = group.getBoundingClientRect();
+          const chartRect = revenueChartEl.getBoundingClientRect();
+          const centerPct = ((groupRect.left - chartRect.left + groupRect.width / 2) / chartRect.width) * 100;
+          const clampedPct = Math.max(16, Math.min(84, centerPct));
+
+          barTooltip.style.left = `${clampedPct}%`;
+          barTooltip.innerHTML = `
+            <div class="rf-chart-tooltip-title">${months[idx]} 2026 Growth</div>
+            <div class="rf-chart-tooltip-row">
+              <span><span class="legend-dot bg-forest-medium me-1"></span>New Customers</span>
+              <strong>${newCustomers[idx]}</strong>
+            </div>
+            <div class="rf-chart-tooltip-row">
+              <span><span class="legend-dot bg-lime-accent me-1"></span>Repeat Buyers</span>
+              <strong>${repeatBuyers[idx]}</strong>
+            </div>
+          `;
+          barTooltip.classList.add('show');
+        });
+
+        barPlot.addEventListener('mouseleave', () => {
+          barTooltip.classList.remove('show');
+        });
+      }
+
+      // -----------------------------------------------------------------
+      // 3. Mobile & Desktop Sidebar Controls + Fullscreen Toggle
+      // -----------------------------------------------------------------
+      const sidebar = document.getElementById('sidebar');
+      const mobileToggleBtn = document.getElementById('sidebar-toggle');
+      const desktopToggleBtn = document.getElementById('desktop-sidebar-toggle');
+
+      const overlay = document.createElement('div');
+      overlay.className = 'sidebar-overlay';
+      document.body.appendChild(overlay);
+
+      if (mobileToggleBtn && sidebar) {
+        mobileToggleBtn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          sidebar.classList.toggle('show');
+          overlay.classList.toggle('show', sidebar.classList.contains('show'));
+        });
+
+        overlay.addEventListener('click', function () {
+          sidebar.classList.remove('show');
+          overlay.classList.remove('show');
+        });
+      }
+
+      document.querySelectorAll('.sidebar-menu-link').forEach(link => {
+        link.addEventListener('click', function () {
+          if (window.innerWidth <= 1200 && sidebar) {
+            sidebar.classList.remove('show');
+            overlay.classList.remove('show');
+          }
+        });
+      });
+
+      if (desktopToggleBtn) {
+        desktopToggleBtn.addEventListener('click', function () {
+          document.body.classList.toggle('sidebar-minimized');
+          const icon = desktopToggleBtn.querySelector('i');
+          if (icon) {
+            icon.className = document.body.classList.contains('sidebar-minimized')
+              ? 'bi bi-chevron-bar-right'
+              : 'bi bi-chevron-bar-left';
+          }
+        });
+      }
+
+      const fullscreenBtn = document.getElementById('btn-fullscreen');
+      if (fullscreenBtn) {
+        fullscreenBtn.addEventListener('click', function () {
+          if (!document.fullscreenElement) {
+            document.documentElement.requestFullscreen().catch(() => {});
+          } else {
+            document.exitFullscreen().catch(() => {});
+          }
+        });
+
+        document.addEventListener('fullscreenchange', () => {
+          const icon = fullscreenBtn.querySelector('i');
+          if (icon) {
+            icon.className = document.fullscreenElement ? 'bi bi-fullscreen-exit' : 'bi bi-arrows-fullscreen';
+          }
+        });
+      }
+
+      // -----------------------------------------------------------------
+      // 4. Smart Search Bar Route Helper
+      // -----------------------------------------------------------------
+      const searchInput = document.getElementById('main-search');
+      const searchBtn = document.getElementById('main-search-btn');
+
+      const routeMap = [
+        { keys: ['offer', 'offers', 'deal', 'deals', 'free', '300', 'bundle', 'discount', 'reward'], url: 'offer.html' },
+        { keys: ['rate', 'rates', 'price', 'pricing', 'list', 'catalog'], url: 'rates.html' },
+        { keys: ['insta', 'instagram', 'reel', 'reels', 'ig'], url: 'platforms/ig.html' },
+        { keys: ['fb', 'facebook', 'watch time', 'watchtime', 'page'], url: 'platforms/fb.html' },
+        { keys: ['tiktok', 'tik tok', 'fyp', 'foryou'], url: 'platforms/tiktok.html' },
+        { keys: ['yt', 'youtube', 'subscriber', 'subscribers', 'sub', 'shorts'], url: 'platforms/yt.html' },
+        { keys: ['snap', 'snapchat', 'spotlight'], url: 'platforms/snapchat.html' },
+        { keys: ['twitter', 'x', 'tweet', 'retweet'], url: 'platforms/twitter.html' },
+        { keys: ['spotify', 'stream', 'streams', 'playlist'], url: 'platforms/spotify.html' },
+        { keys: ['linkedin', 'connection', 'connections'], url: 'platforms/linkedin.html' },
+        { keys: ['telegram', 'tg'], url: 'platforms/telegram.html' },
+        { keys: ['traffic', 'web', 'website', 'seo', 'organic', 'visitor', 'visitors'], url: 'platforms/web-traffic.html' },
+        { keys: ['google', 'map', 'maps', 'whatsapp', 'discord', 'twitch', 'kick', 'reddit', 'pinterest', 'threads', 'snack', 'jaco', 'shopee', 'other'], url: 'platforms/other.html' }
+      ];
+
+      function matchesKey(query, key) {
+        if (key.length <= 3) {
+          return new RegExp('\\b' + key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i').test(query);
+        }
+        return query.includes(key);
+      }
+
+      function handleDashboardSearch() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        if (!q) return;
+        const match = routeMap.find(item => item.keys.some(k => matchesKey(q, k)));
+        window.location.href = match ? match.url : `rates.html?q=${encodeURIComponent(q)}`;
+      }
+
+      if (searchInput && searchBtn) {
+        searchBtn.addEventListener('click', handleDashboardSearch);
+        searchInput.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            handleDashboardSearch();
+          }
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>
